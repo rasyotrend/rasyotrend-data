@@ -2,12 +2,12 @@
   "hisse_kodu": "GEREL",
   "hisse_sektor": "Elektrik Malzemeleri",
   "kaynak_sembol": "BIST:GEREL",
-  "kayit_sayisi": 1344,
+  "kayit_sayisi": 1345,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-11-27",
+  "son_tarih": "2026-11-30",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1344,
+    "mevcut_bar_sayisi": 1345,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:06:02+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10765,6 +10765,14 @@
       "dusuk": 22.3,
       "kapanis": 22.3,
       "hacim": 21470138
+    },
+    {
+      "tarih": "2026-11-30",
+      "acilis": 22.7,
+      "yuksek": 22.9,
+      "dusuk": 20.88,
+      "kapanis": 21.1,
+      "hacim": 8063202
     }
   ]
 }

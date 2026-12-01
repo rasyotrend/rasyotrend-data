@@ -2,12 +2,12 @@
   "hisse_kodu": "OZSUB",
   "hisse_sektor": "Tarım ve Hayvancılık",
   "kaynak_sembol": "BIST:OZSUB",
-  "kayit_sayisi": 1000,
+  "kayit_sayisi": 1001,
   "ilk_tarih": "2022-11-29",
-  "son_tarih": "2026-11-27",
+  "son_tarih": "2026-11-30",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1000,
+    "mevcut_bar_sayisi": 1001,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:10:55+00:00",
     "kaynakta_donen_bar_sayisi": 956,
@@ -8013,6 +8013,14 @@
       "dusuk": 25.94,
       "kapanis": 27.16,
       "hacim": 1017049
+    },
+    {
+      "tarih": "2026-11-30",
+      "acilis": 27.22,
+      "yuksek": 27.5,
+      "dusuk": 26.46,
+      "kapanis": 26.66,
+      "hacim": 560095
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "ARMGD",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:ARMGD",
-  "kayit_sayisi": 477,
+  "kayit_sayisi": 478,
   "ilk_tarih": "2025-01-03",
-  "son_tarih": "2026-11-27",
+  "son_tarih": "2026-11-30",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 477,
+    "mevcut_bar_sayisi": 478,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:00:16+00:00",
     "kaynakta_donen_bar_sayisi": 433,
@@ -3829,6 +3829,14 @@
       "dusuk": 64.4,
       "kapanis": 74.4,
       "hacim": 6803557
+    },
+    {
+      "tarih": "2026-11-30",
+      "acilis": 74.4,
+      "yuksek": 81.65,
+      "dusuk": 72.65,
+      "kapanis": 75,
+      "hacim": 2025496
     }
   ]
 }

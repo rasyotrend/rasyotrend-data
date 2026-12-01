@@ -2,12 +2,12 @@
   "hisse_kodu": "NETGL",
   "hisse_sektor": "Diğer Kimyasal Ürünler",
   "kaynak_sembol": "BIST:NETGL",
-  "kayit_sayisi": 51,
+  "kayit_sayisi": 52,
   "ilk_tarih": "2026-09-17",
-  "son_tarih": "2026-11-27",
+  "son_tarih": "2026-11-30",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 51,
+    "mevcut_bar_sayisi": 52,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:18+00:00",
     "kaynakta_donen_bar_sayisi": 7,
@@ -421,6 +421,14 @@
       "dusuk": 12.8,
       "kapanis": 14.4,
       "hacim": 15834357
+    },
+    {
+      "tarih": "2026-11-30",
+      "acilis": 14.56,
+      "yuksek": 14.6,
+      "dusuk": 12.96,
+      "kapanis": 12.96,
+      "hacim": 9806451
     }
   ]
 }

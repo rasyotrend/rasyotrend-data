@@ -2,12 +2,12 @@
   "hisse_kodu": "PAHOL",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:PAHOL",
-  "kayit_sayisi": 256,
+  "kayit_sayisi": 257,
   "ilk_tarih": "2025-11-21",
-  "son_tarih": "2026-11-27",
+  "son_tarih": "2026-11-30",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 256,
+    "mevcut_bar_sayisi": 257,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:08+00:00",
     "kaynakta_donen_bar_sayisi": 212,
@@ -2061,6 +2061,14 @@
       "dusuk": 0.7,
       "kapanis": 0.74,
       "hacim": 95126478
+    },
+    {
+      "tarih": "2026-11-30",
+      "acilis": 0.74,
+      "yuksek": 0.76,
+      "dusuk": 0.72,
+      "kapanis": 0.72,
+      "hacim": 97830515
     }
   ]
 }

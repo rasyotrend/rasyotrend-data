@@ -2,12 +2,12 @@
   "hisse_kodu": "KLSER",
   "hisse_sektor": "Bina Malzemeleri",
   "kaynak_sembol": "BIST:KLSER",
-  "kayit_sayisi": 839,
+  "kayit_sayisi": 840,
   "ilk_tarih": "2023-07-27",
-  "son_tarih": "2026-11-27",
+  "son_tarih": "2026-11-30",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 839,
+    "mevcut_bar_sayisi": 840,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:08:15+00:00",
     "kaynakta_donen_bar_sayisi": 795,
@@ -6725,6 +6725,14 @@
       "dusuk": 15.04,
       "kapanis": 16.05,
       "hacim": 4212308
+    },
+    {
+      "tarih": "2026-11-30",
+      "acilis": 16.05,
+      "yuksek": 16.18,
+      "dusuk": 14.92,
+      "kapanis": 14.92,
+      "hacim": 1234774
     }
   ]
 }

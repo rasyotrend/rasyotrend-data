@@ -2,12 +2,12 @@
   "hisse_kodu": "KAYSE",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:KAYSE",
-  "kayit_sayisi": 885,
+  "kayit_sayisi": 886,
   "ilk_tarih": "2023-05-18",
-  "son_tarih": "2026-11-27",
+  "son_tarih": "2026-11-30",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 885,
+    "mevcut_bar_sayisi": 886,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:07:58+00:00",
     "kaynakta_donen_bar_sayisi": 841,
@@ -7093,6 +7093,14 @@
       "dusuk": 2.03,
       "kapanis": 2.06,
       "hacim": 5848236
+    },
+    {
+      "tarih": "2026-11-30",
+      "acilis": 2.06,
+      "yuksek": 2.1,
+      "dusuk": 2.02,
+      "kapanis": 2.02,
+      "hacim": 4693789
     }
   ]
 }

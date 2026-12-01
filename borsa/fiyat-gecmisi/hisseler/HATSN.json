@@ -2,12 +2,12 @@
   "hisse_kodu": "HATSN",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:HATSN",
-  "kayit_sayisi": 799,
+  "kayit_sayisi": 800,
   "ilk_tarih": "2023-09-22",
-  "son_tarih": "2026-11-27",
+  "son_tarih": "2026-11-30",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 799,
+    "mevcut_bar_sayisi": 800,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:06:50+00:00",
     "kaynakta_donen_bar_sayisi": 755,
@@ -6405,6 +6405,14 @@
       "dusuk": 21.28,
       "kapanis": 22.08,
       "hacim": 908857
+    },
+    {
+      "tarih": "2026-11-30",
+      "acilis": 21.8,
+      "yuksek": 23,
+      "dusuk": 21.34,
+      "kapanis": 21.38,
+      "hacim": 963382
     }
   ]
 }
