@@ -2,12 +2,12 @@
   "hisse_kodu": "KUVVA",
   "hisse_sektor": "Toptan Ticaret",
   "kaynak_sembol": "BIST:KUVVA",
-  "kayit_sayisi": 1345,
+  "kayit_sayisi": 1347,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1345,
+    "mevcut_bar_sayisi": 1347,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:09:02+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10773,6 +10773,22 @@
       "dusuk": 49.34,
       "kapanis": 49.34,
       "hacim": 123362
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 49.5,
+      "yuksek": 51.5,
+      "dusuk": 47.98,
+      "kapanis": 50.9,
+      "hacim": 106195
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 50,
+      "yuksek": 51.95,
+      "dusuk": 50,
+      "kapanis": 51.3,
+      "hacim": 36047
     }
   ]
 }

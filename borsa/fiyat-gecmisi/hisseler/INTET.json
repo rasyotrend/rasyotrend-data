@@ -2,12 +2,12 @@
   "hisse_kodu": "INTET",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:INTET",
-  "kayit_sayisi": 64,
+  "kayit_sayisi": 66,
   "ilk_tarih": "2026-09-01",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 64,
+    "mevcut_bar_sayisi": 66,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:09+00:00",
     "kaynakta_donen_bar_sayisi": 19,
@@ -525,6 +525,22 @@
       "dusuk": 34.16,
       "kapanis": 34.24,
       "hacim": 1691799
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 34.9,
+      "yuksek": 35.26,
+      "dusuk": 34.4,
+      "kapanis": 34.96,
+      "hacim": 1203784
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 35,
+      "yuksek": 35.3,
+      "dusuk": 34.48,
+      "kapanis": 34.56,
+      "hacim": 891230
     }
   ]
 }

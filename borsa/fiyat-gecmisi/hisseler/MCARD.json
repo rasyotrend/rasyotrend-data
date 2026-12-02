@@ -2,12 +2,12 @@
   "hisse_kodu": "MCARD",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:MCARD",
-  "kayit_sayisi": 180,
+  "kayit_sayisi": 182,
   "ilk_tarih": "2026-03-11",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 180,
+    "mevcut_bar_sayisi": 182,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:58:11+00:00",
     "kaynakta_donen_bar_sayisi": 135,
@@ -1453,6 +1453,22 @@
       "dusuk": 105.8,
       "kapanis": 107.6,
       "hacim": 800737
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 108.9,
+      "yuksek": 109.9,
+      "dusuk": 107.5,
+      "kapanis": 108.6,
+      "hacim": 861529
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 109,
+      "yuksek": 110.9,
+      "dusuk": 106.7,
+      "kapanis": 107.3,
+      "hacim": 528079
     }
   ]
 }

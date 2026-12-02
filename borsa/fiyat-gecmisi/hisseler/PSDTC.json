@@ -2,12 +2,12 @@
   "hisse_kodu": "PSDTC",
   "hisse_sektor": "Toptan Ticaret",
   "kaynak_sembol": "BIST:PSDTC",
-  "kayit_sayisi": 1345,
+  "kayit_sayisi": 1347,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1345,
+    "mevcut_bar_sayisi": 1347,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:11:38+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10773,6 +10773,22 @@
       "dusuk": 66.5,
       "kapanis": 70.05,
       "hacim": 87203
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 73.6,
+      "yuksek": 74.7,
+      "dusuk": 66.45,
+      "kapanis": 67.5,
+      "hacim": 456857
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 67.5,
+      "yuksek": 70.35,
+      "dusuk": 66.9,
+      "kapanis": 67.2,
+      "hacim": 232755
     }
   ]
 }

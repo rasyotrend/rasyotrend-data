@@ -2,12 +2,12 @@
   "hisse_kodu": "TUKAS",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:TUKAS",
-  "kayit_sayisi": 1345,
+  "kayit_sayisi": 1347,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1345,
+    "mevcut_bar_sayisi": 1347,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:00+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10773,6 +10773,22 @@
       "dusuk": 1.75,
       "kapanis": 1.78,
       "hacim": 46155110
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 1.79,
+      "yuksek": 1.9,
+      "dusuk": 1.78,
+      "kapanis": 1.88,
+      "hacim": 77909413
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 1.88,
+      "yuksek": 1.89,
+      "dusuk": 1.83,
+      "kapanis": 1.87,
+      "hacim": 35057175
     }
   ]
 }

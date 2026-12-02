@@ -2,12 +2,12 @@
   "hisse_kodu": "KTLEV",
   "hisse_sektor": "Finansman Şirketleri",
   "kaynak_sembol": "BIST:KTLEV",
-  "kayit_sayisi": 870,
+  "kayit_sayisi": 872,
   "ilk_tarih": "2023-06-12",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 870,
+    "mevcut_bar_sayisi": 872,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:08:57+00:00",
     "kaynakta_donen_bar_sayisi": 825,
@@ -6973,6 +6973,22 @@
       "dusuk": 7.32,
       "kapanis": 7.39,
       "hacim": 696230140
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 7.39,
+      "yuksek": 8.12,
+      "dusuk": 7.25,
+      "kapanis": 8.12,
+      "hacim": 628415680
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 8,
+      "yuksek": 8.58,
+      "dusuk": 7.83,
+      "kapanis": 8.47,
+      "hacim": 519538654
     }
   ]
 }

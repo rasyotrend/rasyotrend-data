@@ -2,12 +2,12 @@
   "hisse_kodu": "SERNT",
   "hisse_sektor": "Bina Malzemeleri",
   "kaynak_sembol": "BIST:SERNT",
-  "kayit_sayisi": 456,
+  "kayit_sayisi": 458,
   "ilk_tarih": "2025-02-04",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 456,
+    "mevcut_bar_sayisi": 458,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:00:02+00:00",
     "kaynakta_donen_bar_sayisi": 411,
@@ -3661,6 +3661,22 @@
       "dusuk": 4.66,
       "kapanis": 4.75,
       "hacim": 946818
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 4.77,
+      "yuksek": 4.94,
+      "dusuk": 4.75,
+      "kapanis": 4.82,
+      "hacim": 1501811
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 4.82,
+      "yuksek": 4.83,
+      "dusuk": 4.71,
+      "kapanis": 4.72,
+      "hacim": 557099
     }
   ]
 }

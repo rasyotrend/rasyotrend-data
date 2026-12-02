@@ -2,12 +2,12 @@
   "hisse_kodu": "SOKE",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:SOKE",
-  "kayit_sayisi": 969,
+  "kayit_sayisi": 971,
   "ilk_tarih": "2023-01-12",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 969,
+    "mevcut_bar_sayisi": 971,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:12:49+00:00",
     "kaynakta_donen_bar_sayisi": 924,
@@ -7765,6 +7765,22 @@
       "dusuk": 6.35,
       "kapanis": 6.39,
       "hacim": 993055
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 6.44,
+      "yuksek": 6.44,
+      "dusuk": 6.37,
+      "kapanis": 6.41,
+      "hacim": 1121632
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 6.42,
+      "yuksek": 6.78,
+      "dusuk": 6.36,
+      "kapanis": 6.49,
+      "hacim": 2310775
     }
   ]
 }

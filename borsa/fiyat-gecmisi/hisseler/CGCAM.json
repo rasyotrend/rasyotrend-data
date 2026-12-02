@@ -2,12 +2,12 @@
   "hisse_kodu": "CGCAM",
   "hisse_sektor": "Cam",
   "kaynak_sembol": "BIST:CGCAM",
-  "kayit_sayisi": 490,
+  "kayit_sayisi": 492,
   "ilk_tarih": "2024-12-17",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 490,
+    "mevcut_bar_sayisi": 492,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:00:20+00:00",
     "kaynakta_donen_bar_sayisi": 445,
@@ -3933,6 +3933,22 @@
       "dusuk": 20.7,
       "kapanis": 22.76,
       "hacim": 3603299
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 23.6,
+      "yuksek": 23.78,
+      "dusuk": 22.12,
+      "kapanis": 22.46,
+      "hacim": 6362686
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 22.52,
+      "yuksek": 23.76,
+      "dusuk": 22.2,
+      "kapanis": 22.78,
+      "hacim": 3970775
     }
   ]
 }

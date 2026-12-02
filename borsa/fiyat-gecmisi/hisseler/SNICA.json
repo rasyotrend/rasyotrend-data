@@ -2,12 +2,12 @@
   "hisse_kodu": "SNICA",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:SNICA",
-  "kayit_sayisi": 1004,
+  "kayit_sayisi": 1006,
   "ilk_tarih": "2022-11-24",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1004,
+    "mevcut_bar_sayisi": 1006,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:12:46+00:00",
     "kaynakta_donen_bar_sayisi": 959,
@@ -8045,6 +8045,22 @@
       "dusuk": 1.93,
       "kapanis": 1.96,
       "hacim": 3803619
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 1.96,
+      "yuksek": 2,
+      "dusuk": 1.95,
+      "kapanis": 1.97,
+      "hacim": 3560490
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 1.97,
+      "yuksek": 1.97,
+      "dusuk": 1.93,
+      "kapanis": 1.95,
+      "hacim": 906130
     }
   ]
 }

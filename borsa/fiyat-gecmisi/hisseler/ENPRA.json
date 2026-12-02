@@ -2,12 +2,12 @@
   "hisse_kodu": "ENPRA",
   "hisse_sektor": "Banka",
   "kaynak_sembol": "BIST:ENPRA",
-  "kayit_sayisi": 162,
+  "kayit_sayisi": 164,
   "ilk_tarih": "2026-04-07",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 162,
+    "mevcut_bar_sayisi": 164,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:58:07+00:00",
     "kaynakta_donen_bar_sayisi": 117,
@@ -1309,6 +1309,22 @@
       "dusuk": 39,
       "kapanis": 39,
       "hacim": 21948
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 39.92,
+      "yuksek": 39.92,
+      "dusuk": 36.04,
+      "kapanis": 37,
+      "hacim": 38609
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 37.22,
+      "yuksek": 37.24,
+      "dusuk": 37.22,
+      "kapanis": 37.24,
+      "hacim": 24243
     }
   ]
 }

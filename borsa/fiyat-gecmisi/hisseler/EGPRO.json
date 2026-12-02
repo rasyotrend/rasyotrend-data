@@ -2,12 +2,12 @@
   "hisse_kodu": "EGPRO",
   "hisse_sektor": "Bina Malzemeleri",
   "kaynak_sembol": "BIST:EGPRO",
-  "kayit_sayisi": 1345,
+  "kayit_sayisi": 1347,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1345,
+    "mevcut_bar_sayisi": 1347,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:53+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10773,6 +10773,22 @@
       "dusuk": 31.6,
       "kapanis": 31.78,
       "hacim": 451172
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 31.78,
+      "yuksek": 32.56,
+      "dusuk": 31.78,
+      "kapanis": 32.46,
+      "hacim": 717338
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 32.48,
+      "yuksek": 33.46,
+      "dusuk": 31.9,
+      "kapanis": 32.7,
+      "hacim": 1181485
     }
   ]
 }

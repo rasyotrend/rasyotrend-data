@@ -2,12 +2,12 @@
   "hisse_kodu": "TKNKA",
   "hisse_sektor": "Diğer Kimyasal Ürünler",
   "kaynak_sembol": "BIST:TKNKA",
-  "kayit_sayisi": 72,
+  "kayit_sayisi": 74,
   "ilk_tarih": "2026-08-20",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 72,
+    "mevcut_bar_sayisi": 74,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:23+00:00",
     "kaynakta_donen_bar_sayisi": 27,
@@ -589,6 +589,22 @@
       "dusuk": 34.78,
       "kapanis": 35.3,
       "hacim": 4001848
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 35.82,
+      "yuksek": 38.3,
+      "dusuk": 34.98,
+      "kapanis": 36.92,
+      "hacim": 4344713
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 37.3,
+      "yuksek": 37.54,
+      "dusuk": 36.16,
+      "kapanis": 36.66,
+      "hacim": 2081844
     }
   ]
 }

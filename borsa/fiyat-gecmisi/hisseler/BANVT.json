@@ -2,12 +2,12 @@
   "hisse_kodu": "BANVT",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:BANVT",
-  "kayit_sayisi": 1345,
+  "kayit_sayisi": 1347,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1345,
+    "mevcut_bar_sayisi": 1347,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:25+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10773,6 +10773,22 @@
       "dusuk": 98,
       "kapanis": 98,
       "hacim": 34533
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 98.25,
+      "yuksek": 104.2,
+      "dusuk": 98.25,
+      "kapanis": 102.1,
+      "hacim": 86243
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 104,
+      "yuksek": 104.5,
+      "dusuk": 100.6,
+      "kapanis": 101.3,
+      "hacim": 26322
     }
   ]
 }

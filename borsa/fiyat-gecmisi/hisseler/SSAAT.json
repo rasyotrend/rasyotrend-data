@@ -2,12 +2,12 @@
   "hisse_kodu": "SSAAT",
   "hisse_sektor": "Perakende Ticaret",
   "kaynak_sembol": "BIST:SSAAT",
-  "kayit_sayisi": 97,
+  "kayit_sayisi": 99,
   "ilk_tarih": "2026-07-16",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 97,
+    "mevcut_bar_sayisi": 99,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:48+00:00",
     "kaynakta_donen_bar_sayisi": 52,
@@ -789,6 +789,22 @@
       "dusuk": 19.5,
       "kapanis": 19.72,
       "hacim": 1191923
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 19.8,
+      "yuksek": 19.98,
+      "dusuk": 19.72,
+      "kapanis": 19.88,
+      "hacim": 499510
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 19.88,
+      "yuksek": 20.34,
+      "dusuk": 19.57,
+      "kapanis": 20.02,
+      "hacim": 836722
     }
   ]
 }

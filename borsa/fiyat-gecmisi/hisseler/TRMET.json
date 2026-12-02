@@ -2,12 +2,12 @@
   "hisse_kodu": "TRMET",
   "hisse_sektor": "Madencilik ve Kıymetli Maden",
   "kaynak_sembol": "BIST:TRMET",
-  "kayit_sayisi": 1345,
+  "kayit_sayisi": 1347,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1345,
+    "mevcut_bar_sayisi": 1347,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:56+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10773,6 +10773,22 @@
       "dusuk": 99.7,
       "kapanis": 101.4,
       "hacim": 5847944
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 101.5,
+      "yuksek": 108.4,
+      "dusuk": 101.5,
+      "kapanis": 107.2,
+      "hacim": 4566199
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 106,
+      "yuksek": 109.1,
+      "dusuk": 106,
+      "kapanis": 107.2,
+      "hacim": 1648683
     }
   ]
 }

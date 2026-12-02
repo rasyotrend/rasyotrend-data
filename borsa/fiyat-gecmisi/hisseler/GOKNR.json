@@ -2,12 +2,12 @@
   "hisse_kodu": "GOKNR",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:GOKNR",
-  "kayit_sayisi": 934,
+  "kayit_sayisi": 936,
   "ilk_tarih": "2023-03-09",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 934,
+    "mevcut_bar_sayisi": 936,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:06:16+00:00",
     "kaynakta_donen_bar_sayisi": 889,
@@ -7485,6 +7485,22 @@
       "dusuk": 11.34,
       "kapanis": 11.43,
       "hacim": 1847350
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 11.43,
+      "yuksek": 11.58,
+      "dusuk": 11.43,
+      "kapanis": 11.55,
+      "hacim": 1723777
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 11.58,
+      "yuksek": 11.58,
+      "dusuk": 11.32,
+      "kapanis": 11.34,
+      "hacim": 1425562
     }
   ]
 }

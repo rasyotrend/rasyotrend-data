@@ -2,12 +2,12 @@
   "hisse_kodu": "BKRGY",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:BKRGY",
-  "kayit_sayisi": 63,
+  "kayit_sayisi": 65,
   "ilk_tarih": "2026-09-02",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 63,
+    "mevcut_bar_sayisi": 65,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:25+00:00",
     "kaynakta_donen_bar_sayisi": 18,
@@ -517,6 +517,22 @@
       "dusuk": 3.64,
       "kapanis": 3.69,
       "hacim": 3214190
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 3.69,
+      "yuksek": 3.76,
+      "dusuk": 3.68,
+      "kapanis": 3.73,
+      "hacim": 2854758
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 3.75,
+      "yuksek": 3.78,
+      "dusuk": 3.69,
+      "kapanis": 3.69,
+      "hacim": 2005632
     }
   ]
 }

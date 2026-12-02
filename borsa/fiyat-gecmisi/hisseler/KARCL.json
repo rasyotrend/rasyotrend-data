@@ -2,12 +2,12 @@
   "hisse_kodu": "KARCL",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:KARCL",
-  "kayit_sayisi": 86,
+  "kayit_sayisi": 88,
   "ilk_tarih": "2026-07-31",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 86,
+    "mevcut_bar_sayisi": 88,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:35+00:00",
     "kaynakta_donen_bar_sayisi": 41,
@@ -701,6 +701,22 @@
       "dusuk": 41.6,
       "kapanis": 42.04,
       "hacim": 15658255
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 42.88,
+      "yuksek": 45.92,
+      "dusuk": 41,
+      "kapanis": 44.78,
+      "hacim": 15754335
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 44.34,
+      "yuksek": 45.38,
+      "dusuk": 42.68,
+      "kapanis": 43.04,
+      "hacim": 8689468
     }
   ]
 }

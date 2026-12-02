@@ -2,12 +2,12 @@
   "hisse_kodu": "ORZAX",
   "hisse_sektor": "İlaç&Sağlık",
   "kaynak_sembol": "BIST:ORZAX",
-  "kayit_sayisi": 103,
+  "kayit_sayisi": 105,
   "ilk_tarih": "2026-07-07",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 103,
+    "mevcut_bar_sayisi": 105,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:57+00:00",
     "kaynakta_donen_bar_sayisi": 58,
@@ -837,6 +837,22 @@
       "dusuk": 62.55,
       "kapanis": 64.2,
       "hacim": 1367833
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 64.75,
+      "yuksek": 65.3,
+      "dusuk": 63.8,
+      "kapanis": 64.2,
+      "hacim": 939783
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 64.5,
+      "yuksek": 64.55,
+      "dusuk": 62.75,
+      "kapanis": 63,
+      "hacim": 594215
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "TATEN",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:TATEN",
-  "kayit_sayisi": 825,
+  "kayit_sayisi": 827,
   "ilk_tarih": "2023-08-17",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 825,
+    "mevcut_bar_sayisi": 827,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:13:15+00:00",
     "kaynakta_donen_bar_sayisi": 780,
@@ -6613,6 +6613,22 @@
       "dusuk": 3.55,
       "kapanis": 3.57,
       "hacim": 6838839
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 3.61,
+      "yuksek": 3.63,
+      "dusuk": 3.55,
+      "kapanis": 3.61,
+      "hacim": 6009241
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 3.65,
+      "yuksek": 3.65,
+      "dusuk": 3.51,
+      "kapanis": 3.53,
+      "hacim": 5707701
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "KLRHO",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:KLRHO",
-  "kayit_sayisi": 1100,
+  "kayit_sayisi": 1102,
   "ilk_tarih": "2022-07-07",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1100,
+    "mevcut_bar_sayisi": 1102,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-10-01T20:37:07+00:00",
     "kaynakta_donen_bar_sayisi": 1059,
@@ -8813,6 +8813,22 @@
       "dusuk": 9.86,
       "kapanis": 9.86,
       "hacim": 10175199
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 9.89,
+      "yuksek": 10.18,
+      "dusuk": 9.86,
+      "kapanis": 10.08,
+      "hacim": 8411703
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 10.09,
+      "yuksek": 10.09,
+      "dusuk": 9.86,
+      "kapanis": 9.92,
+      "hacim": 6412867
     }
   ]
 }

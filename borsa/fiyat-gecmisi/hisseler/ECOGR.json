@@ -2,12 +2,12 @@
   "hisse_kodu": "ECOGR",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:ECOGR",
-  "kayit_sayisi": 271,
+  "kayit_sayisi": 273,
   "ilk_tarih": "2025-11-03",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 271,
+    "mevcut_bar_sayisi": 273,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:13+00:00",
     "kaynakta_donen_bar_sayisi": 226,
@@ -2181,6 +2181,22 @@
       "dusuk": 16.69,
       "kapanis": 16.82,
       "hacim": 1616364
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 16.82,
+      "yuksek": 17.17,
+      "dusuk": 16.7,
+      "kapanis": 16.98,
+      "hacim": 1546625
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 16.96,
+      "yuksek": 17.09,
+      "dusuk": 16.24,
+      "kapanis": 16.37,
+      "hacim": 1618812
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "VAKFA",
   "hisse_sektor": "Faktoring",
   "kaynak_sembol": "BIST:VAKFA",
-  "kayit_sayisi": 258,
+  "kayit_sayisi": 260,
   "ilk_tarih": "2025-11-20",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 258,
+    "mevcut_bar_sayisi": 260,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:10+00:00",
     "kaynakta_donen_bar_sayisi": 213,
@@ -2077,6 +2077,22 @@
       "dusuk": 8.05,
       "kapanis": 8.05,
       "hacim": 2317601
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 8.08,
+      "yuksek": 8.5,
+      "dusuk": 8.08,
+      "kapanis": 8.35,
+      "hacim": 4193105
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 8.35,
+      "yuksek": 8.4,
+      "dusuk": 8.26,
+      "kapanis": 8.31,
+      "hacim": 941028
     }
   ]
 }

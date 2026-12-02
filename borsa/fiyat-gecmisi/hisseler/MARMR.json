@@ -2,12 +2,12 @@
   "hisse_kodu": "MARMR",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:MARMR",
-  "kayit_sayisi": 304,
+  "kayit_sayisi": 306,
   "ilk_tarih": "2025-09-16",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 304,
+    "mevcut_bar_sayisi": 306,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:16+00:00",
     "kaynakta_donen_bar_sayisi": 259,
@@ -2445,6 +2445,22 @@
       "dusuk": 1.05,
       "kapanis": 1.06,
       "hacim": 25434474
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 1.07,
+      "yuksek": 1.16,
+      "dusuk": 1.06,
+      "kapanis": 1.1,
+      "hacim": 91832641
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 1.12,
+      "yuksek": 1.15,
+      "dusuk": 1.08,
+      "kapanis": 1.08,
+      "hacim": 33302759
     }
   ]
 }

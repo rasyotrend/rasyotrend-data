@@ -2,12 +2,12 @@
   "hisse_kodu": "MOPAS",
   "hisse_sektor": "Perakende Ticaret",
   "kaynak_sembol": "BIST:MOPAS",
-  "kayit_sayisi": 460,
+  "kayit_sayisi": 462,
   "ilk_tarih": "2025-01-29",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 460,
+    "mevcut_bar_sayisi": 462,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:00:07+00:00",
     "kaynakta_donen_bar_sayisi": 415,
@@ -3693,6 +3693,22 @@
       "dusuk": 13.92,
       "kapanis": 15.41,
       "hacim": 5725078
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 16.18,
+      "yuksek": 16.7,
+      "dusuk": 15.15,
+      "kapanis": 15.37,
+      "hacim": 11680939
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 16.37,
+      "yuksek": 16.37,
+      "dusuk": 15.25,
+      "kapanis": 15.45,
+      "hacim": 6044162
     }
   ]
 }

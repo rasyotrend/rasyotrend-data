@@ -2,12 +2,12 @@
   "hisse_kodu": "BORSK",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:BORSK",
-  "kayit_sayisi": 697,
+  "kayit_sayisi": 699,
   "ilk_tarih": "2024-02-15",
-  "son_tarih": "2026-11-30",
+  "son_tarih": "2026-12-02",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 697,
+    "mevcut_bar_sayisi": 699,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:03:05+00:00",
     "kaynakta_donen_bar_sayisi": 652,
@@ -5589,6 +5589,22 @@
       "dusuk": 4.58,
       "kapanis": 4.59,
       "hacim": 2600528
+    },
+    {
+      "tarih": "2026-12-01",
+      "acilis": 4.61,
+      "yuksek": 4.68,
+      "dusuk": 4.61,
+      "kapanis": 4.66,
+      "hacim": 1486266
+    },
+    {
+      "tarih": "2026-12-02",
+      "acilis": 4.66,
+      "yuksek": 4.68,
+      "dusuk": 4.59,
+      "kapanis": 4.64,
+      "hacim": 1775576
     }
   ]
 }
