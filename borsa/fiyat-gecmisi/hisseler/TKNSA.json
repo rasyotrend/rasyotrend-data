@@ -2,12 +2,12 @@
   "hisse_kodu": "TKNSA",
   "hisse_sektor": "Perakende Ticaret",
   "kaynak_sembol": "BIST:TKNSA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:37+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 13.28,
       "yuksek": 13.69,
-      "dusuk": 12.62,
-      "kapanis": 12.62,
-      "hacim": 8087840
+      "dusuk": 11.93,
+      "kapanis": 12.1,
+      "hacim": 10024427
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 12.25,
+      "yuksek": 12.25,
+      "dusuk": 11.45,
+      "kapanis": 11.47,
+      "hacim": 2521219
     }
   ]
 }

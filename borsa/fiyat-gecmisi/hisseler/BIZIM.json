@@ -2,12 +2,12 @@
   "hisse_kodu": "BIZIM",
   "hisse_sektor": "Perakende Ticaret",
   "kaynak_sembol": "BIST:BIZIM",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:59+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 13.65,
       "yuksek": 13.65,
-      "dusuk": 13.5,
-      "kapanis": 13.53,
-      "hacim": 80340
+      "dusuk": 13.41,
+      "kapanis": 13.44,
+      "hacim": 125075
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 13.63,
+      "yuksek": 13.63,
+      "dusuk": 12.98,
+      "kapanis": 13.26,
+      "hacim": 185667
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "OSMEN",
   "hisse_sektor": "Aracı Kurumlar",
   "kaynak_sembol": "BIST:OSMEN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:55+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 4.47,
       "yuksek": 4.55,
-      "dusuk": 4.41,
-      "kapanis": 4.41,
-      "hacim": 535110
+      "dusuk": 4.35,
+      "kapanis": 4.36,
+      "hacim": 850099
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 4.37,
+      "yuksek": 4.48,
+      "dusuk": 4.13,
+      "kapanis": 4.15,
+      "hacim": 1628739
     }
   ]
 }

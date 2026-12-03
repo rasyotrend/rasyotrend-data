@@ -2,12 +2,12 @@
   "hisse_kodu": "GOZDE",
   "hisse_sektor": "Girişim Sermayesi Yat. Ort.",
   "kaynak_sembol": "BIST:GOZDE",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:06:19+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 14.62,
       "yuksek": 14.76,
-      "dusuk": 14.45,
-      "kapanis": 14.48,
-      "hacim": 229659
+      "dusuk": 14.37,
+      "kapanis": 14.42,
+      "hacim": 382475
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 14.44,
+      "yuksek": 14.5,
+      "dusuk": 14.21,
+      "kapanis": 14.21,
+      "hacim": 265069
     }
   ]
 }

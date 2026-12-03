@@ -2,12 +2,12 @@
   "hisse_kodu": "ESCAR",
   "hisse_sektor": "İdari ve Destek Hizmet Faal.",
   "kaynak_sembol": "BIST:ESCAR",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:30+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 12.1,
       "yuksek": 12.48,
-      "dusuk": 11.16,
-      "kapanis": 11.21,
-      "hacim": 2508707
+      "dusuk": 10.65,
+      "kapanis": 10.65,
+      "hacim": 3277007
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 10.68,
+      "yuksek": 10.94,
+      "dusuk": 10.1,
+      "kapanis": 10.1,
+      "hacim": 1371276
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "VESBE",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:VESBE",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:26+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 3.34,
       "yuksek": 3.35,
-      "dusuk": 3.28,
-      "kapanis": 3.29,
-      "hacim": 1043918
+      "dusuk": 3.24,
+      "kapanis": 3.28,
+      "hacim": 1463593
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 3.27,
+      "yuksek": 3.33,
+      "dusuk": 3.24,
+      "kapanis": 3.26,
+      "hacim": 1580710
     }
   ]
 }

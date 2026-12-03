@@ -2,12 +2,12 @@
   "hisse_kodu": "BURVA",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:BURVA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:31+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 208.7,
       "yuksek": 208.7,
       "dusuk": 202.3,
-      "kapanis": 204.1,
-      "hacim": 24523
+      "kapanis": 202.9,
+      "hacim": 41559
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 203.2,
+      "yuksek": 214.3,
+      "dusuk": 202.2,
+      "kapanis": 209.1,
+      "hacim": 52183
     }
   ]
 }

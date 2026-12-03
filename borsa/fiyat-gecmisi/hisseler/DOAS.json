@@ -2,12 +2,12 @@
   "hisse_kodu": "DOAS",
   "hisse_sektor": "Otomotiv",
   "kaynak_sembol": "BIST:DOAS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:21+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 117,
       "yuksek": 117.1,
-      "dusuk": 114.6,
-      "kapanis": 114.7,
-      "hacim": 480624
+      "dusuk": 113.9,
+      "kapanis": 115.6,
+      "hacim": 803766
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 116,
+      "yuksek": 116,
+      "dusuk": 111.1,
+      "kapanis": 111.2,
+      "hacim": 1147391
     }
   ]
 }

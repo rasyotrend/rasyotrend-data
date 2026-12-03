@@ -2,12 +2,12 @@
   "hisse_kodu": "MOGAN",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:MOGAN",
-  "kayit_sayisi": 684,
+  "kayit_sayisi": 685,
   "ilk_tarih": "2024-03-07",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 684,
+    "mevcut_bar_sayisi": 685,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:10:16+00:00",
     "kaynakta_donen_bar_sayisi": 637,
@@ -5483,8 +5483,16 @@
       "acilis": 7.83,
       "yuksek": 7.94,
       "dusuk": 7.75,
-      "kapanis": 7.84,
-      "hacim": 4036332
+      "kapanis": 7.83,
+      "hacim": 5016014
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 7.83,
+      "yuksek": 7.92,
+      "dusuk": 7.57,
+      "kapanis": 7.57,
+      "hacim": 6307034
     }
   ]
 }

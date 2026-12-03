@@ -2,12 +2,12 @@
   "hisse_kodu": "AKMGY",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:AKMGY",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:01:10+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 182,
       "yuksek": 183.4,
-      "dusuk": 180.4,
-      "kapanis": 182.2,
-      "hacim": 3457
+      "dusuk": 179,
+      "kapanis": 182,
+      "hacim": 6609
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 181.9,
+      "yuksek": 182,
+      "dusuk": 178.4,
+      "kapanis": 178.4,
+      "hacim": 14327
     }
   ]
 }

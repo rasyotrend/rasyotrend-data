@@ -2,12 +2,12 @@
   "hisse_kodu": "FMIZP",
   "hisse_sektor": "Otomotiv Yan Sanayi",
   "kaynak_sembol": "BIST:FMIZP",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:37+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 211.5,
       "yuksek": 211.9,
       "dusuk": 207.5,
-      "kapanis": 209.3,
-      "hacim": 19519
+      "kapanis": 210.4,
+      "hacim": 25368
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 211,
+      "yuksek": 211,
+      "dusuk": 201.5,
+      "kapanis": 202.2,
+      "hacim": 48859
     }
   ]
 }

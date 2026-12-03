@@ -2,12 +2,12 @@
   "hisse_kodu": "AKBNK",
   "hisse_sektor": "Banka",
   "kaynak_sembol": "BIST:AKBNK",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:01:07+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 59.6,
-      "yuksek": 60.8,
+      "yuksek": 61,
       "dusuk": 59.15,
-      "kapanis": 60.45,
-      "hacim": 93417274
+      "kapanis": 60.7,
+      "hacim": 130396830
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 60.95,
+      "yuksek": 61.2,
+      "dusuk": 59.2,
+      "kapanis": 59.2,
+      "hacim": 122248417
     }
   ]
 }

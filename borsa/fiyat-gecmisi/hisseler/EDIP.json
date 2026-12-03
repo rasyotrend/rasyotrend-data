@@ -2,12 +2,12 @@
   "hisse_kodu": "EDIP",
   "hisse_sektor": "Bayındırlık ve İmar",
   "kaynak_sembol": "BIST:EDIP",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:46+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 21.72,
       "yuksek": 21.78,
       "dusuk": 21.42,
-      "kapanis": 21.56,
-      "hacim": 125104
+      "kapanis": 21.6,
+      "hacim": 180182
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 21.7,
+      "yuksek": 21.74,
+      "dusuk": 20.96,
+      "kapanis": 21.04,
+      "hacim": 189493
     }
   ]
 }

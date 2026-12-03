@@ -2,12 +2,12 @@
   "hisse_kodu": "KRONT",
   "hisse_sektor": "İletişim ve Savunma",
   "kaynak_sembol": "BIST:KRONT",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:08:54+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 14.66,
       "yuksek": 14.7,
-      "dusuk": 14.06,
-      "kapanis": 14.17,
-      "hacim": 744271
+      "dusuk": 13.86,
+      "kapanis": 13.9,
+      "hacim": 1122874
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 13.87,
+      "yuksek": 14.37,
+      "dusuk": 13.64,
+      "kapanis": 14.28,
+      "hacim": 1961908
     }
   ]
 }

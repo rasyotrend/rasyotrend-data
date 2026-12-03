@@ -2,12 +2,12 @@
   "hisse_kodu": "ACSEL",
   "hisse_sektor": "Diğer Kimyasal Ürünler",
   "kaynak_sembol": "BIST:ACSEL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:00:39+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 82.8,
       "yuksek": 87.05,
-      "dusuk": 80.5,
-      "kapanis": 82.1,
-      "hacim": 446886
+      "dusuk": 79.75,
+      "kapanis": 80.2,
+      "hacim": 528405
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 80.2,
+      "yuksek": 81.8,
+      "dusuk": 75.7,
+      "kapanis": 76,
+      "hacim": 193651
     }
   ]
 }

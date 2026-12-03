@@ -2,12 +2,12 @@
   "hisse_kodu": "JANTS",
   "hisse_sektor": "Otomotiv Yan Sanayi",
   "kaynak_sembol": "BIST:JANTS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:07:54+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 10.42,
       "yuksek": 10.46,
       "dusuk": 10.22,
-      "kapanis": 10.28,
-      "hacim": 894008
+      "kapanis": 10.3,
+      "hacim": 1230649
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 10.32,
+      "yuksek": 10.4,
+      "dusuk": 10.06,
+      "kapanis": 10.07,
+      "hacim": 1306969
     }
   ]
 }

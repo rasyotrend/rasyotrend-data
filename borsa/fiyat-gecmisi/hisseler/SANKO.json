@@ -2,12 +2,12 @@
   "hisse_kodu": "SANKO",
   "hisse_sektor": "Toptan Ticaret",
   "kaynak_sembol": "BIST:SANKO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:12:09+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 20.1,
       "yuksek": 20.6,
       "dusuk": 19.73,
-      "kapanis": 20.2,
-      "hacim": 112269
+      "kapanis": 19.96,
+      "hacim": 136752
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 19.96,
+      "yuksek": 20.38,
+      "dusuk": 19.24,
+      "kapanis": 20.3,
+      "hacim": 115572
     }
   ]
 }

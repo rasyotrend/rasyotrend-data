@@ -2,12 +2,12 @@
   "hisse_kodu": "SAFKR",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:SAFKR",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:12:09+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 12.9,
       "yuksek": 12.9,
-      "dusuk": 12.26,
-      "kapanis": 12.35,
-      "hacim": 1234900
+      "dusuk": 12.07,
+      "kapanis": 12.07,
+      "hacim": 1597026
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 12.07,
+      "yuksek": 12.45,
+      "dusuk": 12.01,
+      "kapanis": 12.38,
+      "hacim": 1578186
     }
   ]
 }

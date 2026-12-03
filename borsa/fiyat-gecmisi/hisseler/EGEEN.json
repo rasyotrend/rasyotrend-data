@@ -2,12 +2,12 @@
   "hisse_kodu": "EGEEN",
   "hisse_sektor": "Otomotiv Yan Sanayi",
   "kaynak_sembol": "BIST:EGEEN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:51+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 4467.5,
       "yuksek": 4495,
-      "dusuk": 4392.5,
-      "kapanis": 4395,
-      "hacim": 7376
+      "dusuk": 4362.5,
+      "kapanis": 4375,
+      "hacim": 11002
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 4370,
+      "yuksek": 4417.5,
+      "dusuk": 4227.5,
+      "kapanis": 4235,
+      "hacim": 14735
     }
   ]
 }

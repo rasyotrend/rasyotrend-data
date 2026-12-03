@@ -2,12 +2,12 @@
   "hisse_kodu": "ISCTR",
   "hisse_sektor": "Banka",
   "kaynak_sembol": "BIST:ISCTR",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:07:32+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 11.94,
       "yuksek": 12.11,
       "dusuk": 11.79,
-      "kapanis": 12.01,
-      "hacim": 224076669
+      "kapanis": 12.04,
+      "hacim": 297244320
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 12.09,
+      "yuksek": 12.15,
+      "dusuk": 11.86,
+      "kapanis": 11.96,
+      "hacim": 285079920
     }
   ]
 }

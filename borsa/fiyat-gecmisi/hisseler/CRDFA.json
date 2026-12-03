@@ -2,12 +2,12 @@
   "hisse_kodu": "CRDFA",
   "hisse_sektor": "Faktoring",
   "kaynak_sembol": "BIST:CRDFA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:47+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 6.82,
       "yuksek": 7.09,
       "dusuk": 6.69,
-      "kapanis": 6.9,
-      "hacim": 2013066
+      "kapanis": 6.72,
+      "hacim": 2463698
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 6.78,
+      "yuksek": 6.9,
+      "dusuk": 6.61,
+      "kapanis": 6.89,
+      "hacim": 2190476
     }
   ]
 }

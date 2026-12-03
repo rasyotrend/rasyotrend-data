@@ -2,12 +2,12 @@
   "hisse_kodu": "VSNMD",
   "hisse_sektor": "Madencilik ve Kıymetli Maden",
   "kaynak_sembol": "BIST:VSNMD",
-  "kayit_sayisi": 453,
+  "kayit_sayisi": 454,
   "ilk_tarih": "2025-02-11",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 453,
+    "mevcut_bar_sayisi": 454,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:34+00:00",
     "kaynakta_donen_bar_sayisi": 406,
@@ -3634,9 +3634,17 @@
       "tarih": "2026-12-02",
       "acilis": 19.5,
       "yuksek": 19.5,
-      "dusuk": 18.8,
-      "kapanis": 18.83,
-      "hacim": 376131
+      "dusuk": 18.76,
+      "kapanis": 18.78,
+      "hacim": 511401
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 19.2,
+      "yuksek": 19.42,
+      "dusuk": 18.64,
+      "kapanis": 18.64,
+      "hacim": 632587
     }
   ]
 }

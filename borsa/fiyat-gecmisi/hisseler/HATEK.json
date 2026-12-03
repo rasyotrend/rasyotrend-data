@@ -2,12 +2,12 @@
   "hisse_kodu": "HATEK",
   "hisse_sektor": "Tekstil Ürünleri",
   "kaynak_sembol": "BIST:HATEK",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-09",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:06:50+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 6.02,
       "yuksek": 6.24,
       "dusuk": 6.02,
-      "kapanis": 6.19,
-      "hacim": 72014
+      "kapanis": 6.1,
+      "hacim": 87075
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 6.19,
+      "yuksek": 6.19,
+      "dusuk": 5.85,
+      "kapanis": 5.96,
+      "hacim": 60667
     }
   ]
 }

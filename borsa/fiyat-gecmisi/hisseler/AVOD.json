@@ -2,12 +2,12 @@
   "hisse_kodu": "AVOD",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:AVOD",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:12+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 1.74,
       "yuksek": 1.78,
-      "dusuk": 1.72,
-      "kapanis": 1.73,
-      "hacim": 3460690
+      "dusuk": 1.71,
+      "kapanis": 1.71,
+      "hacim": 4202308
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 1.72,
+      "yuksek": 1.74,
+      "dusuk": 1.64,
+      "kapanis": 1.65,
+      "hacim": 2353930
     }
   ]
 }

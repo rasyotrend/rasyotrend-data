@@ -2,12 +2,12 @@
   "hisse_kodu": "ONCSM",
   "hisse_sektor": "Diğer Kimyasal Ürünler",
   "kaynak_sembol": "BIST:ONCSM",
-  "kayit_sayisi": 977,
+  "kayit_sayisi": 978,
   "ilk_tarih": "2023-01-04",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 977,
+    "mevcut_bar_sayisi": 978,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:10:48+00:00",
     "kaynakta_donen_bar_sayisi": 930,
@@ -7826,9 +7826,17 @@
       "tarih": "2026-12-02",
       "acilis": 100.9,
       "yuksek": 100.9,
-      "dusuk": 94.5,
-      "kapanis": 95.1,
-      "hacim": 368923
+      "dusuk": 93.5,
+      "kapanis": 93.95,
+      "hacim": 558708
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 93.9,
+      "yuksek": 96.3,
+      "dusuk": 92,
+      "kapanis": 92.05,
+      "hacim": 553274
     }
   ]
 }

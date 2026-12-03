@@ -2,12 +2,12 @@
   "hisse_kodu": "EGEGY",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:EGEGY",
-  "kayit_sayisi": 473,
+  "kayit_sayisi": 474,
   "ilk_tarih": "2025-01-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 473,
+    "mevcut_bar_sayisi": 474,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:00:11+00:00",
     "kaynakta_donen_bar_sayisi": 426,
@@ -3794,9 +3794,17 @@
       "tarih": "2026-12-02",
       "acilis": 18.61,
       "yuksek": 18.84,
-      "dusuk": 17.85,
-      "kapanis": 17.98,
-      "hacim": 814824
+      "dusuk": 17.56,
+      "kapanis": 17.68,
+      "hacim": 1531869
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 17.68,
+      "yuksek": 18.56,
+      "dusuk": 17.35,
+      "kapanis": 18.45,
+      "hacim": 2672050
     }
   ]
 }

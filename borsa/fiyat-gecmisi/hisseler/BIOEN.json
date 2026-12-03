@@ -2,12 +2,12 @@
   "hisse_kodu": "BIOEN",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:BIOEN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:59+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 14.15,
       "yuksek": 14.25,
       "dusuk": 13.5,
-      "kapanis": 13.74,
-      "hacim": 2666668
+      "kapanis": 13.57,
+      "hacim": 3906860
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 13.56,
+      "yuksek": 13.75,
+      "dusuk": 13.08,
+      "kapanis": 13.25,
+      "hacim": 860768
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "BVSAN",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:BVSAN",
-  "kayit_sayisi": 954,
+  "kayit_sayisi": 955,
   "ilk_tarih": "2023-02-06",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 954,
+    "mevcut_bar_sayisi": 955,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:03:32+00:00",
     "kaynakta_donen_bar_sayisi": 907,
@@ -7642,9 +7642,17 @@
       "tarih": "2026-12-02",
       "acilis": 55.5,
       "yuksek": 56.15,
-      "dusuk": 54.7,
-      "kapanis": 54.9,
-      "hacim": 217287
+      "dusuk": 54.25,
+      "kapanis": 54.5,
+      "hacim": 304685
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 54.1,
+      "yuksek": 55.4,
+      "dusuk": 52.8,
+      "kapanis": 52.8,
+      "hacim": 264470
     }
   ]
 }

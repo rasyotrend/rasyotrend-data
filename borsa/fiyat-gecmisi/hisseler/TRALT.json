@@ -2,12 +2,12 @@
   "hisse_kodu": "TRALT",
   "hisse_sektor": "Madencilik ve Kıymetli Maden",
   "kaynak_sembol": "BIST:TRALT",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:39+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 35.54,
-      "yuksek": 35.74,
+      "yuksek": 35.8,
       "dusuk": 34.92,
-      "kapanis": 35.22,
-      "hacim": 39880993
+      "kapanis": 35.52,
+      "hacim": 60715595
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 35.98,
+      "yuksek": 36.24,
+      "dusuk": 35.2,
+      "kapanis": 35.52,
+      "hacim": 96030627
     }
   ]
 }

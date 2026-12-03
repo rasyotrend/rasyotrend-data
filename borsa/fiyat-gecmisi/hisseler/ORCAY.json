@@ -2,12 +2,12 @@
   "hisse_kodu": "ORCAY",
   "hisse_sektor": "İçecek",
   "kaynak_sembol": "BIST:ORCAY",
-  "kayit_sayisi": 1317,
+  "kayit_sayisi": 1318,
   "ilk_tarih": "2021-09-02",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1317,
+    "mevcut_bar_sayisi": 1318,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:53+00:00",
     "kaynakta_donen_bar_sayisi": 1270,
@@ -10546,9 +10546,17 @@
       "tarih": "2026-12-02",
       "acilis": 1.76,
       "yuksek": 1.77,
-      "dusuk": 1.72,
-      "kapanis": 1.72,
-      "hacim": 341505
+      "dusuk": 1.67,
+      "kapanis": 1.67,
+      "hacim": 808058
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 1.68,
+      "yuksek": 1.69,
+      "dusuk": 1.61,
+      "kapanis": 1.65,
+      "hacim": 433665
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "AKSUE",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:AKSUE",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:01:10+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 12.25,
       "yuksek": 12.25,
       "dusuk": 11.81,
-      "kapanis": 11.88,
-      "hacim": 452181
+      "kapanis": 11.86,
+      "hacim": 579191
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 11.88,
+      "yuksek": 12.11,
+      "dusuk": 11.56,
+      "kapanis": 11.62,
+      "hacim": 790021
     }
   ]
 }

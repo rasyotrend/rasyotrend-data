@@ -2,12 +2,12 @@
   "hisse_kodu": "RYSAS",
   "hisse_sektor": "Ulaştırma",
   "kaynak_sembol": "BIST:RYSAS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:12:09+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 23.82,
       "yuksek": 23.96,
-      "dusuk": 23.16,
-      "kapanis": 23.32,
-      "hacim": 2857205
+      "dusuk": 22.96,
+      "kapanis": 23,
+      "hacim": 3962004
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 23.04,
+      "yuksek": 23.1,
+      "dusuk": 21.82,
+      "kapanis": 21.9,
+      "hacim": 4806012
     }
   ]
 }

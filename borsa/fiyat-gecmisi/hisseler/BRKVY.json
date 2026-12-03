@@ -2,12 +2,12 @@
   "hisse_kodu": "BRKVY",
   "hisse_sektor": "Varlık Yönetimi",
   "kaynak_sembol": "BIST:BRKVY",
-  "kayit_sayisi": 991,
+  "kayit_sayisi": 992,
   "ilk_tarih": "2022-12-15",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 991,
+    "mevcut_bar_sayisi": 992,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:03:07+00:00",
     "kaynakta_donen_bar_sayisi": 944,
@@ -7938,9 +7938,17 @@
       "tarih": "2026-12-02",
       "acilis": 27.58,
       "yuksek": 27.88,
-      "dusuk": 26.8,
+      "dusuk": 26.54,
       "kapanis": 27.02,
-      "hacim": 520982
+      "hacim": 691564
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 27.46,
+      "yuksek": 28.3,
+      "dusuk": 26.84,
+      "kapanis": 27.58,
+      "hacim": 718562
     }
   ]
 }

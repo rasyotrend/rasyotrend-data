@@ -2,12 +2,12 @@
   "hisse_kodu": "AGHOL",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:AGHOL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:00:57+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 24.5,
       "yuksek": 24.7,
       "dusuk": 24.18,
-      "kapanis": 24.34,
-      "hacim": 1242970
+      "kapanis": 24.2,
+      "hacim": 1676058
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 24.36,
+      "yuksek": 24.48,
+      "dusuk": 23.76,
+      "kapanis": 23.94,
+      "hacim": 1972169
     }
   ]
 }

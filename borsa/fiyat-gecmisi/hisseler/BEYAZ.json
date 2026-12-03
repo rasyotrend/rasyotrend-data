@@ -2,12 +2,12 @@
   "hisse_kodu": "BEYAZ",
   "hisse_sektor": "Ulaştırma",
   "kaynak_sembol": "BIST:BEYAZ",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:30+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 12.81,
       "yuksek": 12.94,
-      "dusuk": 12.6,
-      "kapanis": 12.62,
-      "hacim": 138269
+      "dusuk": 12.52,
+      "kapanis": 12.66,
+      "hacim": 215989
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 12.51,
+      "yuksek": 12.91,
+      "dusuk": 12.32,
+      "kapanis": 12.42,
+      "hacim": 193931
     }
   ]
 }

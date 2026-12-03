@@ -2,12 +2,12 @@
   "hisse_kodu": "ULUSE",
   "hisse_sektor": "Elektrik Malzemeleri",
   "kaynak_sembol": "BIST:ULUSE",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:08+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 122.6,
       "yuksek": 125,
-      "dusuk": 122.6,
-      "kapanis": 123,
-      "hacim": 52871
+      "dusuk": 122,
+      "kapanis": 122.8,
+      "hacim": 71140
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 122.9,
+      "yuksek": 126.5,
+      "dusuk": 119.9,
+      "kapanis": 120.3,
+      "hacim": 106755
     }
   ]
 }

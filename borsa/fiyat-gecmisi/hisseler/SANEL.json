@@ -2,12 +2,12 @@
   "hisse_kodu": "SANEL",
   "hisse_sektor": "Bayındırlık ve İmar",
   "kaynak_sembol": "BIST:SANEL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:12:09+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 27.42,
       "yuksek": 27.84,
-      "dusuk": 26.92,
-      "kapanis": 26.92,
-      "hacim": 129286
+      "dusuk": 26.18,
+      "kapanis": 26.7,
+      "hacim": 267440
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 26.7,
+      "yuksek": 27.28,
+      "dusuk": 25.56,
+      "kapanis": 25.62,
+      "hacim": 156214
     }
   ]
 }

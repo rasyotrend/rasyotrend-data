@@ -2,12 +2,12 @@
   "hisse_kodu": "PSGYO",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:PSGYO",
-  "kayit_sayisi": 1243,
+  "kayit_sayisi": 1244,
   "ilk_tarih": "2021-12-16",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1243,
+    "mevcut_bar_sayisi": 1244,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:11:36+00:00",
     "kaynakta_donen_bar_sayisi": 1196,
@@ -9954,9 +9954,17 @@
       "tarih": "2026-12-02",
       "acilis": 1.27,
       "yuksek": 1.3,
-      "dusuk": 1.24,
+      "dusuk": 1.23,
+      "kapanis": 1.24,
+      "hacim": 59041533
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 1.25,
+      "yuksek": 1.29,
+      "dusuk": 1.23,
       "kapanis": 1.25,
-      "hacim": 42840389
+      "hacim": 51314820
     }
   ]
 }

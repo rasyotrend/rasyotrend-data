@@ -2,12 +2,12 @@
   "hisse_kodu": "EKDMR",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:EKDMR",
-  "kayit_sayisi": 134,
+  "kayit_sayisi": 135,
   "ilk_tarih": "2026-05-22",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 134,
+    "mevcut_bar_sayisi": 135,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:58:02+00:00",
     "kaynakta_donen_bar_sayisi": 87,
@@ -1082,9 +1082,17 @@
       "tarih": "2026-12-02",
       "acilis": 21.98,
       "yuksek": 21.98,
-      "dusuk": 20.94,
-      "kapanis": 21.08,
-      "hacim": 1128205
+      "dusuk": 20.52,
+      "kapanis": 20.62,
+      "hacim": 1540828
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 20.72,
+      "yuksek": 21.1,
+      "dusuk": 20.1,
+      "kapanis": 20.18,
+      "hacim": 1078670
     }
   ]
 }

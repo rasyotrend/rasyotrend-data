@@ -2,12 +2,12 @@
   "hisse_kodu": "KONYA",
   "hisse_sektor": "Çimento, Beton",
   "kaynak_sembol": "BIST:KONYA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:08:50+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 2882.5,
       "yuksek": 2885,
-      "dusuk": 2825,
-      "kapanis": 2830,
-      "hacim": 3819
+      "dusuk": 2810,
+      "kapanis": 2815,
+      "hacim": 5033
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2815,
+      "yuksek": 2855,
+      "dusuk": 2757.5,
+      "kapanis": 2787.5,
+      "hacim": 8470
     }
   ]
 }

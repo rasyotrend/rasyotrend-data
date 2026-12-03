@@ -2,12 +2,12 @@
   "hisse_kodu": "MEDTR",
   "hisse_sektor": "İlaç&Sağlık",
   "kaynak_sembol": "BIST:MEDTR",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:09:41+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 17.15,
       "yuksek": 17.53,
       "dusuk": 17.13,
-      "kapanis": 17.3,
-      "hacim": 240416
+      "kapanis": 17.36,
+      "hacim": 333114
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 17.41,
+      "yuksek": 17.48,
+      "dusuk": 17.12,
+      "kapanis": 17.38,
+      "hacim": 171621
     }
   ]
 }

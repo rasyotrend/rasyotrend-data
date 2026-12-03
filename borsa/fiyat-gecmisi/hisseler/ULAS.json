@@ -2,12 +2,12 @@
   "hisse_kodu": "ULAS",
   "hisse_sektor": "Lokanta ve Oteller",
   "kaynak_sembol": "BIST:ULAS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:03+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 10.3,
       "yuksek": 10.66,
-      "dusuk": 10.3,
-      "kapanis": 10.44,
-      "hacim": 71780
+      "dusuk": 10,
+      "kapanis": 10.46,
+      "hacim": 119465
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 10.46,
+      "yuksek": 10.65,
+      "dusuk": 10.21,
+      "kapanis": 10.26,
+      "hacim": 177085
     }
   ]
 }

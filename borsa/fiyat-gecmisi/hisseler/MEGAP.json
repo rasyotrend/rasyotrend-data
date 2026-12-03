@@ -2,12 +2,12 @@
   "hisse_kodu": "MEGAP",
   "hisse_sektor": "Tekstil Ürünleri",
   "kaynak_sembol": "BIST:MEGAP",
-  "kayit_sayisi": 1338,
+  "kayit_sayisi": 1339,
   "ilk_tarih": "2021-07-08",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1338,
+    "mevcut_bar_sayisi": 1339,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:09:46+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10714,9 +10714,17 @@
       "tarih": "2026-12-02",
       "acilis": 0.85,
       "yuksek": 0.85,
-      "dusuk": 0.85,
-      "kapanis": 0.85,
-      "hacim": 235577
+      "dusuk": 0.83,
+      "kapanis": 0.83,
+      "hacim": 300327
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 0.85,
+      "yuksek": 0.85,
+      "dusuk": 0.84,
+      "kapanis": 0.84,
+      "hacim": 394437
     }
   ]
 }

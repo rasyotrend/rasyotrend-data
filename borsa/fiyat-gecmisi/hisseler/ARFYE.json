@@ -2,12 +2,12 @@
   "hisse_kodu": "ARFYE",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:ARFYE",
-  "kayit_sayisi": 229,
+  "kayit_sayisi": 230,
   "ilk_tarih": "2026-01-05",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 229,
+    "mevcut_bar_sayisi": 230,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:03+00:00",
     "kaynakta_donen_bar_sayisi": 182,
@@ -1842,9 +1842,17 @@
       "tarih": "2026-12-02",
       "acilis": 12.65,
       "yuksek": 12.9,
-      "dusuk": 12.05,
-      "kapanis": 12.1,
-      "hacim": 1985582
+      "dusuk": 11.96,
+      "kapanis": 12.07,
+      "hacim": 3039405
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 12.07,
+      "yuksek": 12.4,
+      "dusuk": 11.72,
+      "kapanis": 12.09,
+      "hacim": 1569920
     }
   ]
 }

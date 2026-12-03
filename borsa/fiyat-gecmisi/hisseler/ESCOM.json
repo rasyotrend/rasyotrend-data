@@ -2,12 +2,12 @@
   "hisse_kodu": "ESCOM",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:ESCOM",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:30+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 3.19,
       "yuksek": 3.21,
-      "dusuk": 3.14,
-      "kapanis": 3.14,
-      "hacim": 6177525
+      "dusuk": 3.13,
+      "kapanis": 3.16,
+      "hacim": 7958329
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 3.16,
+      "yuksek": 3.21,
+      "dusuk": 3.09,
+      "kapanis": 3.09,
+      "hacim": 6807344
     }
   ]
 }

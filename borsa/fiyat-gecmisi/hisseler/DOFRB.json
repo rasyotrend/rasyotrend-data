@@ -2,12 +2,12 @@
   "hisse_kodu": "DOFRB",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:DOFRB",
-  "kayit_sayisi": 309,
+  "kayit_sayisi": 310,
   "ilk_tarih": "2025-09-11",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 309,
+    "mevcut_bar_sayisi": 310,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:18+00:00",
     "kaynakta_donen_bar_sayisi": 262,
@@ -2482,9 +2482,17 @@
       "tarih": "2026-12-02",
       "acilis": 50,
       "yuksek": 50.85,
-      "dusuk": 48.78,
-      "kapanis": 48.84,
-      "hacim": 1173403
+      "dusuk": 48.12,
+      "kapanis": 48.52,
+      "hacim": 1743584
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 48.32,
+      "yuksek": 50.3,
+      "dusuk": 47.94,
+      "kapanis": 48.12,
+      "hacim": 2049168
     }
   ]
 }

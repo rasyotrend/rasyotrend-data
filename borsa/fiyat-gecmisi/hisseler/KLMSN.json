@@ -2,12 +2,12 @@
   "hisse_kodu": "KLMSN",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:KLMSN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:08:12+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 17.17,
       "yuksek": 17.23,
-      "dusuk": 16.9,
-      "kapanis": 17.05,
-      "hacim": 95979
+      "dusuk": 16.87,
+      "kapanis": 16.88,
+      "hacim": 137034
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 16.9,
+      "yuksek": 17.1,
+      "dusuk": 15.82,
+      "kapanis": 15.85,
+      "hacim": 529307
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "AYCES",
   "hisse_sektor": "Lokanta ve Oteller",
   "kaynak_sembol": "BIST:AYCES",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:17+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 303,
       "yuksek": 305.75,
-      "dusuk": 296.5,
-      "kapanis": 297,
-      "hacim": 26930
+      "dusuk": 294.25,
+      "kapanis": 294.25,
+      "hacim": 38610
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 298,
+      "yuksek": 298.5,
+      "dusuk": 288.5,
+      "kapanis": 288.75,
+      "hacim": 27954
     }
   ]
 }

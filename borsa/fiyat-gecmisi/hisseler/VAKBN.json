@@ -2,12 +2,12 @@
   "hisse_kodu": "VAKBN",
   "hisse_sektor": "Banka",
   "kaynak_sembol": "BIST:VAKBN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:08+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 30.12,
       "yuksek": 30.82,
       "dusuk": 29.96,
-      "kapanis": 30.56,
-      "hacim": 22547142
+      "kapanis": 30.64,
+      "hacim": 27634305
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 30.82,
+      "yuksek": 30.96,
+      "dusuk": 30.24,
+      "kapanis": 30.32,
+      "hacim": 23693047
     }
   ]
 }

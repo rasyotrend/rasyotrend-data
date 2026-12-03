@@ -2,12 +2,12 @@
   "hisse_kodu": "BRISA",
   "hisse_sektor": "Otomotiv Yan Sanayi",
   "kaynak_sembol": "BIST:BRISA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:07+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 70.7,
       "yuksek": 74.2,
       "dusuk": 70.55,
-      "kapanis": 73.45,
-      "hacim": 224860
+      "kapanis": 72.5,
+      "hacim": 281686
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 73,
+      "yuksek": 73.6,
+      "dusuk": 69.8,
+      "kapanis": 70.8,
+      "hacim": 189613
     }
   ]
 }

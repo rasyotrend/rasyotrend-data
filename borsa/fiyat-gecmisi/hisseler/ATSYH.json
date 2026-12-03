@@ -2,12 +2,12 @@
   "hisse_kodu": "ATSYH",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:ATSYH",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:17+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 64,
       "yuksek": 64,
-      "dusuk": 63.95,
-      "kapanis": 63.95,
-      "hacim": 10400
+      "dusuk": 61.15,
+      "kapanis": 61.15,
+      "hacim": 19087
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 61,
+      "yuksek": 61,
+      "dusuk": 60,
+      "kapanis": 60,
+      "hacim": 14209
     }
   ]
 }

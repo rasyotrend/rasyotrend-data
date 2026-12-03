@@ -2,12 +2,12 @@
   "hisse_kodu": "SAHOL",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:SAHOL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:12:09+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 77.55,
       "yuksek": 78.55,
       "dusuk": 77.2,
-      "kapanis": 77.8,
-      "hacim": 20559816
+      "kapanis": 78.45,
+      "hacim": 29734782
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 78.75,
+      "yuksek": 79,
+      "dusuk": 77.05,
+      "kapanis": 77.3,
+      "hacim": 22752338
     }
   ]
 }

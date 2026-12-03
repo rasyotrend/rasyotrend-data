@@ -2,12 +2,12 @@
   "hisse_kodu": "ADGYO",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:ADGYO",
-  "kayit_sayisi": 804,
+  "kayit_sayisi": 805,
   "ilk_tarih": "2023-09-20",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 804,
+    "mevcut_bar_sayisi": 805,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:00:58+00:00",
     "kaynakta_donen_bar_sayisi": 757,
@@ -6442,9 +6442,17 @@
       "tarih": "2026-12-02",
       "acilis": 48.94,
       "yuksek": 48.94,
-      "dusuk": 47.64,
-      "kapanis": 47.82,
-      "hacim": 102214
+      "dusuk": 47.52,
+      "kapanis": 47.7,
+      "hacim": 145776
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 47.7,
+      "yuksek": 48,
+      "dusuk": 46,
+      "kapanis": 46.6,
+      "hacim": 220369
     }
   ]
 }

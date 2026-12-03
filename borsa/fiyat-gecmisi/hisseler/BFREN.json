@@ -2,12 +2,12 @@
   "hisse_kodu": "BFREN",
   "hisse_sektor": "Otomotiv Yan Sanayi",
   "kaynak_sembol": "BIST:BFREN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:56+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 97,
       "yuksek": 97.05,
       "dusuk": 95.75,
-      "kapanis": 96.3,
-      "hacim": 121793
+      "kapanis": 96.4,
+      "hacim": 149361
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 96.95,
+      "yuksek": 97.25,
+      "dusuk": 93.25,
+      "kapanis": 93.25,
+      "hacim": 138850
     }
   ]
 }

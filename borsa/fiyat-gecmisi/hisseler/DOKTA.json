@@ -2,12 +2,12 @@
   "hisse_kodu": "DOKTA",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:DOKTA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:39+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 13.61,
       "yuksek": 14.7,
       "dusuk": 13.31,
-      "kapanis": 14,
-      "hacim": 120921
+      "kapanis": 14.2,
+      "hacim": 159285
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 14.07,
+      "yuksek": 14.46,
+      "dusuk": 13.37,
+      "kapanis": 13.5,
+      "hacim": 126282
     }
   ]
 }

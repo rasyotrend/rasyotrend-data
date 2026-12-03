@@ -2,12 +2,12 @@
   "hisse_kodu": "GLYHO",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:GLYHO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:06:14+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 14.55,
-      "yuksek": 14.78,
+      "yuksek": 14.79,
       "dusuk": 14.48,
-      "kapanis": 14.7,
-      "hacim": 3222896
+      "kapanis": 14.69,
+      "hacim": 5419550
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 14.69,
+      "yuksek": 14.76,
+      "dusuk": 14.27,
+      "kapanis": 14.3,
+      "hacim": 3605451
     }
   ]
 }

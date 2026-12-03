@@ -2,12 +2,12 @@
   "hisse_kodu": "TABGD",
   "hisse_sektor": "Lokanta ve Oteller",
   "kaynak_sembol": "BIST:TABGD",
-  "kayit_sayisi": 778,
+  "kayit_sayisi": 779,
   "ilk_tarih": "2023-10-26",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 778,
+    "mevcut_bar_sayisi": 779,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:13:24+00:00",
     "kaynakta_donen_bar_sayisi": 731,
@@ -6234,9 +6234,17 @@
       "tarih": "2026-12-02",
       "acilis": 178.6,
       "yuksek": 179.8,
-      "dusuk": 175.4,
-      "kapanis": 175.8,
-      "hacim": 265778
+      "dusuk": 174.2,
+      "kapanis": 174.2,
+      "hacim": 361820
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 178.5,
+      "yuksek": 178.5,
+      "dusuk": 170,
+      "kapanis": 170,
+      "hacim": 278504
     }
   ]
 }

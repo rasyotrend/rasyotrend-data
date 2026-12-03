@@ -2,12 +2,12 @@
   "hisse_kodu": "TEZOL",
   "hisse_sektor": "Kağıt Ürünleri",
   "kaynak_sembol": "BIST:TEZOL",
-  "kayit_sayisi": 1308,
+  "kayit_sayisi": 1309,
   "ilk_tarih": "2021-09-15",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1308,
+    "mevcut_bar_sayisi": 1309,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:34+00:00",
     "kaynakta_donen_bar_sayisi": 1261,
@@ -10474,9 +10474,17 @@
       "tarih": "2026-12-02",
       "acilis": 6.48,
       "yuksek": 6.49,
-      "dusuk": 6.4,
-      "kapanis": 6.42,
-      "hacim": 138098
+      "dusuk": 6.33,
+      "kapanis": 6.34,
+      "hacim": 339910
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 6.45,
+      "yuksek": 6.45,
+      "dusuk": 6.16,
+      "kapanis": 6.16,
+      "hacim": 567165
     }
   ]
 }

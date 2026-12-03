@@ -2,12 +2,12 @@
   "hisse_kodu": "CCOLA",
   "hisse_sektor": "İçecek",
   "kaynak_sembol": "BIST:CCOLA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:44+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 80.25,
-      "yuksek": 82.2,
+      "yuksek": 82.7,
       "dusuk": 80.1,
-      "kapanis": 82.05,
-      "hacim": 2456580
+      "kapanis": 82.65,
+      "hacim": 3952278
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 82.6,
+      "yuksek": 83.75,
+      "dusuk": 81.85,
+      "kapanis": 82.85,
+      "hacim": 2798686
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "EFOR",
   "hisse_sektor": "İçecek",
   "kaynak_sembol": "BIST:EFOR",
-  "kayit_sayisi": 606,
+  "kayit_sayisi": 607,
   "ilk_tarih": "2024-07-05",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 606,
+    "mevcut_bar_sayisi": 607,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:04:46+00:00",
     "kaynakta_donen_bar_sayisi": 559,
@@ -4858,9 +4858,17 @@
       "tarih": "2026-12-02",
       "acilis": 11.81,
       "yuksek": 12.02,
-      "dusuk": 11.45,
-      "kapanis": 11.63,
-      "hacim": 19863752
+      "dusuk": 11.44,
+      "kapanis": 11.44,
+      "hacim": 25544928
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 11.52,
+      "yuksek": 11.99,
+      "dusuk": 11.16,
+      "kapanis": 11.98,
+      "hacim": 39473552
     }
   ]
 }

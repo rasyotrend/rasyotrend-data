@@ -2,12 +2,12 @@
   "hisse_kodu": "FRIGO",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:FRIGO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:57+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 2.35,
       "yuksek": 2.39,
       "dusuk": 2.32,
-      "kapanis": 2.34,
-      "hacim": 6516011
+      "kapanis": 2.36,
+      "hacim": 9740192
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2.36,
+      "yuksek": 2.45,
+      "dusuk": 2.36,
+      "kapanis": 2.39,
+      "hacim": 18645658
     }
   ]
 }

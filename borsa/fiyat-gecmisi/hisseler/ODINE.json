@@ -2,12 +2,12 @@
   "hisse_kodu": "ODINE",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:ODINE",
-  "kayit_sayisi": 674,
+  "kayit_sayisi": 675,
   "ilk_tarih": "2024-03-21",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 674,
+    "mevcut_bar_sayisi": 675,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:10:43+00:00",
     "kaynakta_donen_bar_sayisi": 627,
@@ -5402,9 +5402,17 @@
       "tarih": "2026-12-02",
       "acilis": 67.2,
       "yuksek": 70.2,
-      "dusuk": 65.95,
-      "kapanis": 67.7,
-      "hacim": 5637832
+      "dusuk": 65.8,
+      "kapanis": 66,
+      "hacim": 7300431
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 67.15,
+      "yuksek": 72.6,
+      "dusuk": 66.25,
+      "kapanis": 68.6,
+      "hacim": 9562105
     }
   ]
 }

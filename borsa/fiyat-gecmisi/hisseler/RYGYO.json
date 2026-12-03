@@ -2,12 +2,12 @@
   "hisse_kodu": "RYGYO",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:RYGYO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:12:09+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 42.24,
       "yuksek": 43.52,
-      "dusuk": 41.72,
-      "kapanis": 41.76,
-      "hacim": 288060
+      "dusuk": 41.02,
+      "kapanis": 41.02,
+      "hacim": 427390
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 41.02,
+      "yuksek": 42.76,
+      "dusuk": 39.68,
+      "kapanis": 40.4,
+      "hacim": 1375632
     }
   ]
 }

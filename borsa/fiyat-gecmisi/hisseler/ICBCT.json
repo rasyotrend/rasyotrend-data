@@ -2,12 +2,12 @@
   "hisse_kodu": "ICBCT",
   "hisse_sektor": "Banka",
   "kaynak_sembol": "BIST:ICBCT",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:07:02+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 11.16,
-      "yuksek": 11.18,
+      "yuksek": 11.19,
       "dusuk": 11,
       "kapanis": 11.13,
-      "hacim": 745754
+      "hacim": 1075969
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 11.17,
+      "yuksek": 11.29,
+      "dusuk": 10.85,
+      "kapanis": 10.85,
+      "hacim": 1173755
     }
   ]
 }

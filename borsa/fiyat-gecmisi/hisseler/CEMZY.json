@@ -2,12 +2,12 @@
   "hisse_kodu": "CEMZY",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:CEMZY",
-  "kayit_sayisi": 562,
+  "kayit_sayisi": 563,
   "ilk_tarih": "2024-09-09",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 562,
+    "mevcut_bar_sayisi": 563,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:00:25+00:00",
     "kaynakta_donen_bar_sayisi": 515,
@@ -4505,10 +4505,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 6.51,
-      "yuksek": 6.86,
+      "yuksek": 6.96,
       "dusuk": 6.43,
-      "kapanis": 6.81,
-      "hacim": 4103752
+      "kapanis": 6.75,
+      "hacim": 11403674
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 6.75,
+      "yuksek": 7.38,
+      "dusuk": 6.75,
+      "kapanis": 7.1,
+      "hacim": 17397343
     }
   ]
 }

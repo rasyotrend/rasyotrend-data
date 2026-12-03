@@ -2,12 +2,12 @@
   "hisse_kodu": "ATAGY",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:ATAGY",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:01:53+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 6.48,
-      "yuksek": 6.59,
+      "yuksek": 6.6,
       "dusuk": 6.42,
       "kapanis": 6.5,
-      "hacim": 44069
+      "hacim": 60877
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 6.5,
+      "yuksek": 6.69,
+      "dusuk": 6.39,
+      "kapanis": 6.42,
+      "hacim": 20275
     }
   ]
 }

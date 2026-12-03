@@ -2,12 +2,12 @@
   "hisse_kodu": "TMSN",
   "hisse_sektor": "Otomotiv",
   "kaynak_sembol": "BIST:TMSN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:37+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 44.72,
       "yuksek": 44.76,
-      "dusuk": 43.7,
-      "kapanis": 43.78,
-      "hacim": 102775
+      "dusuk": 43.38,
+      "kapanis": 43.86,
+      "hacim": 168519
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 43.86,
+      "yuksek": 45.24,
+      "dusuk": 43.76,
+      "kapanis": 45,
+      "hacim": 552016
     }
   ]
 }

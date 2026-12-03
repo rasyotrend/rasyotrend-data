@@ -2,12 +2,12 @@
   "hisse_kodu": "ODAS",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:ODAS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:34+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 4.02,
       "yuksek": 4.04,
-      "dusuk": 3.97,
-      "kapanis": 3.99,
-      "hacim": 8687758
+      "dusuk": 3.95,
+      "kapanis": 3.97,
+      "hacim": 15746152
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 4,
+      "yuksek": 4,
+      "dusuk": 3.85,
+      "kapanis": 3.85,
+      "hacim": 16097688
     }
   ]
 }

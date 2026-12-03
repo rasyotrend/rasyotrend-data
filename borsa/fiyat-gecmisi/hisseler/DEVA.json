@@ -2,12 +2,12 @@
   "hisse_kodu": "DEVA",
   "hisse_sektor": "İlaç&Sağlık",
   "kaynak_sembol": "BIST:DEVA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:18+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 68.4,
-      "yuksek": 70.4,
+      "yuksek": 70.6,
       "dusuk": 68.15,
-      "kapanis": 70,
-      "hacim": 209323
+      "kapanis": 70.2,
+      "hacim": 331380
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 70.5,
+      "yuksek": 70.7,
+      "dusuk": 67.6,
+      "kapanis": 68.15,
+      "hacim": 202898
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "BESLR",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:BESLR",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:30+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 9.37,
       "yuksek": 9.37,
-      "dusuk": 9.17,
-      "kapanis": 9.19,
-      "hacim": 384221
+      "dusuk": 9.16,
+      "kapanis": 9.2,
+      "hacim": 558169
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 9.2,
+      "yuksek": 9.3,
+      "dusuk": 9.08,
+      "kapanis": 9.08,
+      "hacim": 761387
     }
   ]
 }

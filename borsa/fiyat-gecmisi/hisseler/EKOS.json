@@ -2,12 +2,12 @@
   "hisse_kodu": "EKOS",
   "hisse_sektor": "Elektrik Malzemeleri",
   "kaynak_sembol": "BIST:EKOS",
-  "kayit_sayisi": 760,
+  "kayit_sayisi": 761,
   "ilk_tarih": "2023-11-21",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 760,
+    "mevcut_bar_sayisi": 761,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:04:53+00:00",
     "kaynakta_donen_bar_sayisi": 713,
@@ -6089,10 +6089,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 2.3,
-      "yuksek": 2.33,
+      "yuksek": 2.36,
       "dusuk": 2.28,
-      "kapanis": 2.3,
-      "hacim": 3713010
+      "kapanis": 2.35,
+      "hacim": 6292624
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2.39,
+      "yuksek": 2.43,
+      "dusuk": 2.27,
+      "kapanis": 2.27,
+      "hacim": 3926587
     }
   ]
 }

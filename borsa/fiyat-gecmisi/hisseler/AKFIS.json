@@ -2,12 +2,12 @@
   "hisse_kodu": "AKFIS",
   "hisse_sektor": "Bayındırlık ve İmar",
   "kaynak_sembol": "BIST:AKFIS",
-  "kayit_sayisi": 466,
+  "kayit_sayisi": 467,
   "ilk_tarih": "2025-01-23",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 466,
+    "mevcut_bar_sayisi": 467,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:00:14+00:00",
     "kaynakta_donen_bar_sayisi": 419,
@@ -3738,9 +3738,17 @@
       "tarih": "2026-12-02",
       "acilis": 16.12,
       "yuksek": 16.64,
-      "dusuk": 16.08,
-      "kapanis": 16.1,
-      "hacim": 9795895
+      "dusuk": 15.98,
+      "kapanis": 16.01,
+      "hacim": 12153564
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 16.18,
+      "yuksek": 16.46,
+      "dusuk": 16.07,
+      "kapanis": 16.27,
+      "hacim": 8869785
     }
   ]
 }

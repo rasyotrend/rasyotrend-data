@@ -2,12 +2,12 @@
   "hisse_kodu": "KENT",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:KENT",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:08:09+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 239,
       "yuksek": 239,
-      "dusuk": 237.9,
-      "kapanis": 237.9,
-      "hacim": 1344
+      "dusuk": 236.2,
+      "kapanis": 236.2,
+      "hacim": 1916
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 239,
+      "yuksek": 239,
+      "dusuk": 230,
+      "kapanis": 230,
+      "hacim": 1471
     }
   ]
 }

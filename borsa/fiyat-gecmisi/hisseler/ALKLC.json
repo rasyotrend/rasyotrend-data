@@ -2,12 +2,12 @@
   "hisse_kodu": "ALKLC",
   "hisse_sektor": "İçecek",
   "kaynak_sembol": "BIST:ALKLC",
-  "kayit_sayisi": 626,
+  "kayit_sayisi": 627,
   "ilk_tarih": "2024-06-04",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 626,
+    "mevcut_bar_sayisi": 627,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:01:29+00:00",
     "kaynakta_donen_bar_sayisi": 579,
@@ -5017,10 +5017,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 26.4,
-      "yuksek": 29,
+      "yuksek": 30.3,
       "dusuk": 26,
-      "kapanis": 28.02,
-      "hacim": 1390655
+      "kapanis": 29.76,
+      "hacim": 1871193
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 29.38,
+      "yuksek": 31.42,
+      "dusuk": 27.98,
+      "kapanis": 29.9,
+      "hacim": 1294092
     }
   ]
 }

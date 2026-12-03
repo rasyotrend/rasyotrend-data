@@ -2,12 +2,12 @@
   "hisse_kodu": "EUHOL",
   "hisse_sektor": "Yatırım Şirketleri",
   "kaynak_sembol": "BIST:EUHOL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-13",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:30+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 5.25,
       "yuksek": 5.25,
-      "dusuk": 5.2,
-      "kapanis": 5.2,
-      "hacim": 58316
+      "dusuk": 5.04,
+      "kapanis": 5.19,
+      "hacim": 71781
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 5.19,
+      "yuksek": 5.19,
+      "dusuk": 4.92,
+      "kapanis": 4.92,
+      "hacim": 103159
     }
   ]
 }

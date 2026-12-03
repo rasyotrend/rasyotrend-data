@@ -2,12 +2,12 @@
   "hisse_kodu": "QNBFK",
   "hisse_sektor": "Finansal Kiralama",
   "kaynak_sembol": "BIST:QNBFK",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:11:54+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 32.5,
       "yuksek": 32.5,
-      "dusuk": 32.3,
-      "kapanis": 32.3,
-      "hacim": 3922
+      "dusuk": 30.62,
+      "kapanis": 31.52,
+      "hacim": 11482
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 31.52,
+      "yuksek": 31.52,
+      "dusuk": 31.38,
+      "kapanis": 31.38,
+      "hacim": 11146
     }
   ]
 }

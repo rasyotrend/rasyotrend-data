@@ -2,12 +2,12 @@
   "hisse_kodu": "KSTUR",
   "hisse_sektor": "Lokanta ve Oteller",
   "kaynak_sembol": "BIST:KSTUR",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:08:54+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 1478,
       "yuksek": 1478,
       "dusuk": 1402,
-      "kapanis": 1411,
-      "hacim": 188
+      "kapanis": 1413,
+      "hacim": 301
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 1400,
+      "yuksek": 1400,
+      "dusuk": 1343,
+      "kapanis": 1343,
+      "hacim": 337
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "GESAN",
   "hisse_sektor": "Bayındırlık ve İmar",
   "kaynak_sembol": "BIST:GESAN",
-  "kayit_sayisi": 1326,
+  "kayit_sayisi": 1327,
   "ilk_tarih": "2021-08-19",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1326,
+    "mevcut_bar_sayisi": 1327,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:06:02+00:00",
     "kaynakta_donen_bar_sayisi": 1279,
@@ -10617,10 +10617,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 31.84,
-      "yuksek": 32.1,
+      "yuksek": 32.3,
       "dusuk": 31.26,
-      "kapanis": 31.8,
-      "hacim": 2874651
+      "kapanis": 31.68,
+      "hacim": 4412866
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 31.68,
+      "yuksek": 32.6,
+      "dusuk": 30.54,
+      "kapanis": 30.76,
+      "hacim": 5879242
     }
   ]
 }

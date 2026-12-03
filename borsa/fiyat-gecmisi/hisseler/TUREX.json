@@ -2,12 +2,12 @@
   "hisse_kodu": "TUREX",
   "hisse_sektor": "Ulaştırma",
   "kaynak_sembol": "BIST:TUREX",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:01+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 4.42,
       "yuksek": 4.42,
-      "dusuk": 4.26,
-      "kapanis": 4.27,
-      "hacim": 3445707
+      "dusuk": 4.25,
+      "kapanis": 4.26,
+      "hacim": 5169651
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 4.28,
+      "yuksek": 4.3,
+      "dusuk": 4.2,
+      "kapanis": 4.2,
+      "hacim": 3568578
     }
   ]
 }

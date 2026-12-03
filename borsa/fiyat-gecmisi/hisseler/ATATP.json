@@ -2,12 +2,12 @@
   "hisse_kodu": "ATATP",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:ATATP",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:01:56+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 181.2,
       "yuksek": 182,
       "dusuk": 174.5,
-      "kapanis": 178.7,
-      "hacim": 375580
+      "kapanis": 178,
+      "hacim": 446405
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 178,
+      "yuksek": 180,
+      "dusuk": 171.7,
+      "kapanis": 171.7,
+      "hacim": 320124
     }
   ]
 }

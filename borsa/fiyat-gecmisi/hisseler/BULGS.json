@@ -2,12 +2,12 @@
   "hisse_kodu": "BULGS",
   "hisse_sektor": "Girişim Sermayesi Yat. Ort.",
   "kaynak_sembol": "BIST:BULGS",
-  "kayit_sayisi": 445,
+  "kayit_sayisi": 446,
   "ilk_tarih": "2025-02-21",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 445,
+    "mevcut_bar_sayisi": 446,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:21+00:00",
     "kaynakta_donen_bar_sayisi": 398,
@@ -3570,9 +3570,17 @@
       "tarih": "2026-12-02",
       "acilis": 5.8,
       "yuksek": 6.09,
-      "dusuk": 5.42,
-      "kapanis": 5.69,
-      "hacim": 22741076
+      "dusuk": 5.41,
+      "kapanis": 5.46,
+      "hacim": 29012701
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 5.53,
+      "yuksek": 6,
+      "dusuk": 5.46,
+      "kapanis": 6,
+      "hacim": 19039645
     }
   ]
 }

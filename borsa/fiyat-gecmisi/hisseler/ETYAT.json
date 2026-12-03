@@ -2,12 +2,12 @@
   "hisse_kodu": "ETYAT",
   "hisse_sektor": "Menkul Kıymet Yat. Ort.",
   "kaynak_sembol": "BIST:ETYAT",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:33+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 8.45,
-      "yuksek": 9.09,
+      "yuksek": 9.21,
       "dusuk": 8.45,
-      "kapanis": 9.09,
-      "hacim": 388514
+      "kapanis": 9.1,
+      "hacim": 609292
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 9.1,
+      "yuksek": 9.31,
+      "dusuk": 8.89,
+      "kapanis": 9.11,
+      "hacim": 443195
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "BRSAN",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:BRSAN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:13+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 698,
       "yuksek": 706.5,
-      "dusuk": 686,
-      "kapanis": 689,
-      "hacim": 1099912
+      "dusuk": 670,
+      "kapanis": 670.5,
+      "hacim": 1504425
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 674.5,
+      "yuksek": 679,
+      "dusuk": 662,
+      "kapanis": 667.5,
+      "hacim": 1110179
     }
   ]
 }

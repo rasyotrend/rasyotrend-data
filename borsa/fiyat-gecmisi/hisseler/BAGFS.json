@@ -2,12 +2,12 @@
   "hisse_kodu": "BAGFS",
   "hisse_sektor": "Gübre ve Zirai Ürünler",
   "kaynak_sembol": "BIST:BAGFS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:22+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 14.28,
       "yuksek": 14.29,
-      "dusuk": 14.02,
-      "kapanis": 14.06,
-      "hacim": 172325
+      "dusuk": 13.9,
+      "kapanis": 14.12,
+      "hacim": 393666
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 14.12,
+      "yuksek": 14.36,
+      "dusuk": 13.8,
+      "kapanis": 13.83,
+      "hacim": 422659
     }
   ]
 }

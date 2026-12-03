@@ -2,12 +2,12 @@
   "hisse_kodu": "KCHOL",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:KCHOL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:08:09+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 193.4,
       "yuksek": 194.4,
-      "dusuk": 191.5,
-      "kapanis": 191.9,
-      "hacim": 9389281
+      "dusuk": 190.8,
+      "kapanis": 191,
+      "hacim": 14298296
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 192.1,
+      "yuksek": 192.5,
+      "dusuk": 186.4,
+      "kapanis": 187,
+      "hacim": 17716115
     }
   ]
 }

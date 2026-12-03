@@ -2,12 +2,12 @@
   "hisse_kodu": "ALCTL",
   "hisse_sektor": "İletişim ve Savunma",
   "kaynak_sembol": "BIST:ALCTL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-13",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:01:10+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 67.7,
       "yuksek": 67.7,
-      "dusuk": 64.55,
-      "kapanis": 64.9,
-      "hacim": 153642
+      "dusuk": 64.15,
+      "kapanis": 64.15,
+      "hacim": 204778
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 64.25,
+      "yuksek": 65.15,
+      "dusuk": 62.5,
+      "kapanis": 62.6,
+      "hacim": 153603
     }
   ]
 }

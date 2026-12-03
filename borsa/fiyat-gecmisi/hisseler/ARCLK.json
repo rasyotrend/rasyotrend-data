@@ -2,12 +2,12 @@
   "hisse_kodu": "ARCLK",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:ARCLK",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:01:46+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 63.8,
       "yuksek": 65.8,
-      "dusuk": 63.35,
-      "kapanis": 63.5,
-      "hacim": 898379
+      "dusuk": 62.55,
+      "kapanis": 62.55,
+      "hacim": 1231492
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 62.55,
+      "yuksek": 63.05,
+      "dusuk": 60.8,
+      "kapanis": 60.8,
+      "hacim": 1170290
     }
   ]
 }

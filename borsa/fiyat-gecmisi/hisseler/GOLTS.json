@@ -2,12 +2,12 @@
   "hisse_kodu": "GOLTS",
   "hisse_sektor": "Çimento, Beton",
   "kaynak_sembol": "BIST:GOLTS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:06:19+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 219.2,
       "yuksek": 220,
-      "dusuk": 216,
-      "kapanis": 216.4,
-      "hacim": 41794
+      "dusuk": 213.6,
+      "kapanis": 214.2,
+      "hacim": 66436
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 215.1,
+      "yuksek": 215.9,
+      "dusuk": 208.7,
+      "kapanis": 208.7,
+      "hacim": 51847
     }
   ]
 }

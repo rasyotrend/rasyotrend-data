@@ -2,12 +2,12 @@
   "hisse_kodu": "CRFSA",
   "hisse_sektor": "Perakende Ticaret",
   "kaynak_sembol": "BIST:CRFSA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:47+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 141.2,
       "yuksek": 142,
-      "dusuk": 137.1,
-      "kapanis": 139.1,
-      "hacim": 633816
+      "dusuk": 136,
+      "kapanis": 137.1,
+      "hacim": 865785
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 138.1,
+      "yuksek": 141.8,
+      "dusuk": 137.3,
+      "kapanis": 138.9,
+      "hacim": 775823
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "CIMSA",
   "hisse_sektor": "Çimento, Beton",
   "kaynak_sembol": "BIST:CIMSA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:44+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 39.46,
       "yuksek": 39.64,
-      "dusuk": 38.9,
-      "kapanis": 38.92,
-      "hacim": 1914263
+      "dusuk": 38.7,
+      "kapanis": 38.94,
+      "hacim": 2538269
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 38.96,
+      "yuksek": 39.06,
+      "dusuk": 37.86,
+      "kapanis": 38.3,
+      "hacim": 3645383
     }
   ]
 }

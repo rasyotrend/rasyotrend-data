@@ -2,12 +2,12 @@
   "hisse_kodu": "AVTUR",
   "hisse_sektor": "Lokanta ve Oteller",
   "kaynak_sembol": "BIST:AVTUR",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:17+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 8.01,
       "yuksek": 8.15,
-      "dusuk": 7.98,
-      "kapanis": 8.06,
-      "hacim": 129226
+      "dusuk": 7.94,
+      "kapanis": 7.94,
+      "hacim": 209570
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 7.95,
+      "yuksek": 8.03,
+      "dusuk": 7.84,
+      "kapanis": 7.85,
+      "hacim": 34893
     }
   ]
 }

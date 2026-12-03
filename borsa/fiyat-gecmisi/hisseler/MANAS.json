@@ -2,12 +2,12 @@
   "hisse_kodu": "MANAS",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:MANAS",
-  "kayit_sayisi": 1343,
+  "kayit_sayisi": 1344,
   "ilk_tarih": "2021-07-27",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1343,
+    "mevcut_bar_sayisi": 1344,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:09:41+00:00",
     "kaynakta_donen_bar_sayisi": 1296,
@@ -10753,10 +10753,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 3.43,
-      "yuksek": 3.89,
+      "yuksek": 4.02,
       "dusuk": 3.43,
-      "kapanis": 3.82,
-      "hacim": 7727580
+      "kapanis": 3.66,
+      "hacim": 10882719
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 3.55,
+      "yuksek": 3.8,
+      "dusuk": 3.55,
+      "kapanis": 3.68,
+      "hacim": 8482431
     }
   ]
 }

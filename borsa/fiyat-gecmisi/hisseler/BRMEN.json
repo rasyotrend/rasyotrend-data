@@ -2,12 +2,12 @@
   "hisse_kodu": "BRMEN",
   "hisse_sektor": "Tekstil Ürünleri",
   "kaynak_sembol": "BIST:BRMEN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:13+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 4.38,
-      "yuksek": 4.9,
+      "yuksek": 5.29,
       "dusuk": 4.38,
-      "kapanis": 4.9,
-      "hacim": 138517
+      "kapanis": 5.29,
+      "hacim": 216774
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 5.04,
+      "yuksek": 5.04,
+      "dusuk": 4.96,
+      "kapanis": 4.96,
+      "hacim": 221640
     }
   ]
 }

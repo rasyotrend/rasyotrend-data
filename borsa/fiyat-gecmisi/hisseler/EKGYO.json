@@ -2,12 +2,12 @@
   "hisse_kodu": "EKGYO",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:EKGYO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:53+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 16.23,
       "yuksek": 16.25,
-      "dusuk": 15.82,
-      "kapanis": 15.99,
-      "hacim": 60676724
+      "dusuk": 15.7,
+      "kapanis": 15.86,
+      "hacim": 106869505
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 15.98,
+      "yuksek": 15.98,
+      "dusuk": 15.41,
+      "kapanis": 15.41,
+      "hacim": 92312641
     }
   ]
 }

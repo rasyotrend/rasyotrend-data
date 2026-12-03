@@ -2,12 +2,12 @@
   "hisse_kodu": "ATEKS",
   "hisse_sektor": "Tekstil Ürünleri",
   "kaynak_sembol": "BIST:ATEKS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-06-22",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:01:56+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 59.2,
-      "yuksek": 59.5,
+      "yuksek": 60,
       "dusuk": 59.2,
-      "kapanis": 59.5,
-      "hacim": 3770
+      "kapanis": 60,
+      "hacim": 5447
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 61.05,
+      "yuksek": 62.8,
+      "dusuk": 61.05,
+      "kapanis": 62.8,
+      "hacim": 4672
     }
   ]
 }

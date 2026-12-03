@@ -2,12 +2,12 @@
   "hisse_kodu": "KOPOL",
   "hisse_sektor": "Diğer Kimyasal Ürünler",
   "kaynak_sembol": "BIST:KOPOL",
-  "kayit_sayisi": 911,
+  "kayit_sayisi": 912,
   "ilk_tarih": "2023-04-13",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 911,
+    "mevcut_bar_sayisi": 912,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:08:50+00:00",
     "kaynakta_donen_bar_sayisi": 864,
@@ -7297,10 +7297,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 2.72,
-      "yuksek": 2.75,
+      "yuksek": 2.8,
       "dusuk": 2.7,
-      "kapanis": 2.71,
-      "hacim": 1370427
+      "kapanis": 2.76,
+      "hacim": 4705183
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2.76,
+      "yuksek": 2.79,
+      "dusuk": 2.64,
+      "kapanis": 2.65,
+      "hacim": 3836255
     }
   ]
 }

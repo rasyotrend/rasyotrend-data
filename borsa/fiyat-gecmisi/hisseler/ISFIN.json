@@ -2,12 +2,12 @@
   "hisse_kodu": "ISFIN",
   "hisse_sektor": "Finansal Kiralama",
   "kaynak_sembol": "BIST:ISFIN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:07:32+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 14.45,
       "yuksek": 14.58,
-      "dusuk": 14.25,
-      "kapanis": 14.32,
-      "hacim": 428855
+      "dusuk": 14.21,
+      "kapanis": 14.25,
+      "hacim": 1366682
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 14.25,
+      "yuksek": 14.37,
+      "dusuk": 13.87,
+      "kapanis": 13.87,
+      "hacim": 915342
     }
   ]
 }

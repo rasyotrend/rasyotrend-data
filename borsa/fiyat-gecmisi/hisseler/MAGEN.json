@@ -2,12 +2,12 @@
   "hisse_kodu": "MAGEN",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:MAGEN",
-  "kayit_sayisi": 1297,
+  "kayit_sayisi": 1298,
   "ilk_tarih": "2021-09-30",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1297,
+    "mevcut_bar_sayisi": 1298,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:09:34+00:00",
     "kaynakta_donen_bar_sayisi": 1250,
@@ -10386,9 +10386,17 @@
       "tarih": "2026-12-02",
       "acilis": 3.06,
       "yuksek": 3.08,
-      "dusuk": 2.85,
-      "kapanis": 2.89,
-      "hacim": 21556902
+      "dusuk": 2.8,
+      "kapanis": 2.87,
+      "hacim": 26984085
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2.81,
+      "yuksek": 3.15,
+      "dusuk": 2.73,
+      "kapanis": 3.12,
+      "hacim": 51532077
     }
   ]
 }

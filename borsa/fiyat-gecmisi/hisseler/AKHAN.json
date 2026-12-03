@@ -2,12 +2,12 @@
   "hisse_kodu": "AKHAN",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:AKHAN",
-  "kayit_sayisi": 205,
+  "kayit_sayisi": 206,
   "ilk_tarih": "2026-02-06",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 205,
+    "mevcut_bar_sayisi": 206,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:58:50+00:00",
     "kaynakta_donen_bar_sayisi": 158,
@@ -1651,8 +1651,16 @@
       "acilis": 27.58,
       "yuksek": 28.54,
       "dusuk": 27.2,
-      "kapanis": 27.82,
-      "hacim": 1517654
+      "kapanis": 27.88,
+      "hacim": 1846790
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 28,
+      "yuksek": 28.76,
+      "dusuk": 27.06,
+      "kapanis": 27.48,
+      "hacim": 2355067
     }
   ]
 }

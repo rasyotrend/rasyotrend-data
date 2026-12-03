@@ -2,12 +2,12 @@
   "hisse_kodu": "MPARK",
   "hisse_sektor": "İlaç&Sağlık",
   "kaynak_sembol": "BIST:MPARK",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:18+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 417.25,
-      "yuksek": 423,
+      "yuksek": 424.25,
       "dusuk": 414.5,
-      "kapanis": 421.75,
-      "hacim": 208588
+      "kapanis": 423.75,
+      "hacim": 267242
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 424.25,
+      "yuksek": 428.5,
+      "dusuk": 421,
+      "kapanis": 424,
+      "hacim": 316120
     }
   ]
 }

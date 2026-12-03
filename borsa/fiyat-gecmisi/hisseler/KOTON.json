@@ -2,12 +2,12 @@
   "hisse_kodu": "KOTON",
   "hisse_sektor": "Giyim Eşyası",
   "kaynak_sembol": "BIST:KOTON",
-  "kayit_sayisi": 643,
+  "kayit_sayisi": 644,
   "ilk_tarih": "2024-05-10",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 643,
+    "mevcut_bar_sayisi": 644,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:08:52+00:00",
     "kaynakta_donen_bar_sayisi": 596,
@@ -5154,9 +5154,17 @@
       "tarih": "2026-12-02",
       "acilis": 7.9,
       "yuksek": 8.16,
-      "dusuk": 7.89,
-      "kapanis": 7.95,
-      "hacim": 668081
+      "dusuk": 7.88,
+      "kapanis": 7.92,
+      "hacim": 785885
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 7.99,
+      "yuksek": 7.99,
+      "dusuk": 7.62,
+      "kapanis": 7.84,
+      "hacim": 701550
     }
   ]
 }

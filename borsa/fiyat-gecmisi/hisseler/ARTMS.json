@@ -2,12 +2,12 @@
   "hisse_kodu": "ARTMS",
   "hisse_sektor": "Tekstil Ürünleri",
   "kaynak_sembol": "BIST:ARTMS",
-  "kayit_sayisi": 687,
+  "kayit_sayisi": 688,
   "ilk_tarih": "2024-03-04",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 687,
+    "mevcut_bar_sayisi": 688,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:01:46+00:00",
     "kaynakta_donen_bar_sayisi": 640,
@@ -5506,9 +5506,17 @@
       "tarih": "2026-12-02",
       "acilis": 24,
       "yuksek": 25.2,
-      "dusuk": 23.26,
-      "kapanis": 23.48,
-      "hacim": 860886
+      "dusuk": 23.08,
+      "kapanis": 23.22,
+      "hacim": 1050385
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 23.22,
+      "yuksek": 24.2,
+      "dusuk": 22.68,
+      "kapanis": 24,
+      "hacim": 655238
     }
   ]
 }

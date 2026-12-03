@@ -2,12 +2,12 @@
   "hisse_kodu": "NETAS",
   "hisse_sektor": "İletişim ve Savunma",
   "kaynak_sembol": "BIST:NETAS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:18+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 45.66,
       "yuksek": 48.06,
       "dusuk": 45.66,
-      "kapanis": 46.56,
-      "hacim": 832604
+      "kapanis": 46.26,
+      "hacim": 932105
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 46.26,
+      "yuksek": 46.4,
+      "dusuk": 44,
+      "kapanis": 44,
+      "hacim": 571310
     }
   ]
 }

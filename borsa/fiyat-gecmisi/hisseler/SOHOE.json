@@ -2,12 +2,12 @@
   "hisse_kodu": "SOHOE",
   "hisse_sektor": "Giyim Eşyası",
   "kaynak_sembol": "BIST:SOHOE",
-  "kayit_sayisi": 106,
+  "kayit_sayisi": 107,
   "ilk_tarih": "2026-07-06",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 106,
+    "mevcut_bar_sayisi": 107,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:59+00:00",
     "kaynakta_donen_bar_sayisi": 59,
@@ -858,9 +858,17 @@
       "tarih": "2026-12-02",
       "acilis": 4.73,
       "yuksek": 4.78,
-      "dusuk": 4.64,
-      "kapanis": 4.67,
-      "hacim": 3428980
+      "dusuk": 4.51,
+      "kapanis": 4.58,
+      "hacim": 7360907
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 4.62,
+      "yuksek": 4.77,
+      "dusuk": 4.31,
+      "kapanis": 4.31,
+      "hacim": 13920908
     }
   ]
 }

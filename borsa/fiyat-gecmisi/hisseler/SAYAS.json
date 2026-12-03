@@ -2,12 +2,12 @@
   "hisse_kodu": "SAYAS",
   "hisse_sektor": "Elektrik Malzemeleri",
   "kaynak_sembol": "BIST:SAYAS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:12:09+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 40.26,
       "yuksek": 42.84,
-      "dusuk": 40.22,
-      "kapanis": 40.22,
-      "hacim": 905551
+      "dusuk": 39.98,
+      "kapanis": 40.14,
+      "hacim": 1122800
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 40.8,
+      "yuksek": 41.1,
+      "dusuk": 37.8,
+      "kapanis": 38.12,
+      "hacim": 810663
     }
   ]
 }

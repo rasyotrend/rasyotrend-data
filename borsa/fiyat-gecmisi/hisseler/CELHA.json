@@ -2,12 +2,12 @@
   "hisse_kodu": "CELHA",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:CELHA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:44+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 31,
       "yuksek": 31.58,
       "dusuk": 30.7,
-      "kapanis": 31.06,
-      "hacim": 771383
+      "kapanis": 31.1,
+      "hacim": 1153153
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 31.1,
+      "yuksek": 31.54,
+      "dusuk": 30.3,
+      "kapanis": 31.3,
+      "hacim": 1411462
     }
   ]
 }

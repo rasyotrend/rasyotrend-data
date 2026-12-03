@@ -2,12 +2,12 @@
   "hisse_kodu": "UCAYM",
   "hisse_sektor": "Bayındırlık ve İmar",
   "kaynak_sembol": "BIST:UCAYM",
-  "kayit_sayisi": 216,
+  "kayit_sayisi": 217,
   "ilk_tarih": "2026-01-22",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 216,
+    "mevcut_bar_sayisi": 217,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:58:55+00:00",
     "kaynakta_donen_bar_sayisi": 169,
@@ -1738,9 +1738,17 @@
       "tarih": "2026-12-02",
       "acilis": 10.58,
       "yuksek": 11.1,
-      "dusuk": 10.42,
-      "kapanis": 10.42,
-      "hacim": 1924287
+      "dusuk": 10.16,
+      "kapanis": 10.17,
+      "hacim": 2432462
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 10.23,
+      "yuksek": 10.5,
+      "dusuk": 10,
+      "kapanis": 10.04,
+      "hacim": 1333164
     }
   ]
 }

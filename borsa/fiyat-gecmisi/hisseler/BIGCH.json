@@ -2,12 +2,12 @@
   "hisse_kodu": "BIGCH",
   "hisse_sektor": "Lokanta ve Oteller",
   "kaynak_sembol": "BIST:BIGCH",
-  "kayit_sayisi": 894,
+  "kayit_sayisi": 895,
   "ilk_tarih": "2023-05-10",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 894,
+    "mevcut_bar_sayisi": 895,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:02:47+00:00",
     "kaynakta_donen_bar_sayisi": 847,
@@ -7163,8 +7163,16 @@
       "acilis": 2.22,
       "yuksek": 2.28,
       "dusuk": 2.19,
-      "kapanis": 2.2,
-      "hacim": 2338753
+      "kapanis": 2.24,
+      "hacim": 2636614
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2.24,
+      "yuksek": 2.25,
+      "dusuk": 2.15,
+      "kapanis": 2.18,
+      "hacim": 1418608
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "MAALT",
   "hisse_sektor": "Lokanta ve Oteller",
   "kaynak_sembol": "BIST:MAALT",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:09:31+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 756,
       "yuksek": 767,
-      "dusuk": 736,
-      "kapanis": 737.5,
-      "hacim": 11853
+      "dusuk": 727,
+      "kapanis": 732.5,
+      "hacim": 16987
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 732.5,
+      "yuksek": 737.5,
+      "dusuk": 725.5,
+      "kapanis": 727.5,
+      "hacim": 6610
     }
   ]
 }

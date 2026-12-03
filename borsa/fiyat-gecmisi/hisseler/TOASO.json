@@ -2,12 +2,12 @@
   "hisse_kodu": "TOASO",
   "hisse_sektor": "Otomotiv",
   "kaynak_sembol": "BIST:TOASO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:39+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 254.5,
       "yuksek": 256.5,
-      "dusuk": 246.5,
-      "kapanis": 247.1,
-      "hacim": 1969834
+      "dusuk": 243.1,
+      "kapanis": 248,
+      "hacim": 3657735
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 250,
+      "yuksek": 250.25,
+      "dusuk": 237.6,
+      "kapanis": 241.7,
+      "hacim": 4278093
     }
   ]
 }

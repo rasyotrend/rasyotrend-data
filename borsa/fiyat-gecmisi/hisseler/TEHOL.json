@@ -2,12 +2,12 @@
   "hisse_kodu": "TEHOL",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:TEHOL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:31+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 2.13,
       "yuksek": 2.32,
       "dusuk": 2.13,
-      "kapanis": 2.21,
-      "hacim": 36563600
+      "kapanis": 2.19,
+      "hacim": 51258543
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2.08,
+      "yuksek": 2.19,
+      "dusuk": 2.01,
+      "kapanis": 2.03,
+      "hacim": 48149539
     }
   ]
 }

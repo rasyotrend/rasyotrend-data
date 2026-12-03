@@ -2,12 +2,12 @@
   "hisse_kodu": "MERKO",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:MERKO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:04+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 0.86,
       "yuksek": 0.87,
-      "dusuk": 0.85,
-      "kapanis": 0.86,
-      "hacim": 6385608
+      "dusuk": 0.84,
+      "kapanis": 0.84,
+      "hacim": 10097991
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 0.85,
+      "yuksek": 0.86,
+      "dusuk": 0.83,
+      "kapanis": 0.83,
+      "hacim": 5884003
     }
   ]
 }

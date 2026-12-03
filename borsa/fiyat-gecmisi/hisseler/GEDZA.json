@@ -2,12 +2,12 @@
   "hisse_kodu": "GEDZA",
   "hisse_sektor": "Diğer Kimyasal Ürünler",
   "kaynak_sembol": "BIST:GEDZA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:06:02+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 18.18,
-      "yuksek": 18.18,
+      "yuksek": 18.19,
       "dusuk": 17.2,
-      "kapanis": 17.37,
-      "hacim": 118151
+      "kapanis": 17.51,
+      "hacim": 241592
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 17.9,
+      "yuksek": 17.9,
+      "dusuk": 17.2,
+      "kapanis": 17.32,
+      "hacim": 126020
     }
   ]
 }

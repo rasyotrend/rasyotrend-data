@@ -2,12 +2,12 @@
   "hisse_kodu": "IMASM",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:IMASM",
-  "kayit_sayisi": 1147,
+  "kayit_sayisi": 1148,
   "ilk_tarih": "2022-04-29",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1147,
+    "mevcut_bar_sayisi": 1148,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:07:24+00:00",
     "kaynakta_donen_bar_sayisi": 1100,
@@ -9186,9 +9186,17 @@
       "tarih": "2026-12-02",
       "acilis": 1.4,
       "yuksek": 1.4,
-      "dusuk": 1.35,
-      "kapanis": 1.38,
-      "hacim": 2973128
+      "dusuk": 1.34,
+      "kapanis": 1.35,
+      "hacim": 4865498
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 1.35,
+      "yuksek": 1.38,
+      "dusuk": 1.34,
+      "kapanis": 1.35,
+      "hacim": 4751935
     }
   ]
 }

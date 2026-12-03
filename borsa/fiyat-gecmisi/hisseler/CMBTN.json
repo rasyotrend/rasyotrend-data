@@ -2,12 +2,12 @@
   "hisse_kodu": "CMBTN",
   "hisse_sektor": "Çimento, Beton",
   "kaynak_sembol": "BIST:CMBTN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:44+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 948,
       "yuksek": 964,
-      "dusuk": 938,
-      "kapanis": 947.5,
-      "hacim": 3901
+      "dusuk": 931,
+      "kapanis": 931,
+      "hacim": 6429
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 933,
+      "yuksek": 957,
+      "dusuk": 923,
+      "kapanis": 923,
+      "hacim": 4653
     }
   ]
 }

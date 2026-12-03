@@ -2,12 +2,12 @@
   "hisse_kodu": "BORLS",
   "hisse_sektor": "İdari ve Destek Hizmet Faal.",
   "kaynak_sembol": "BIST:BORLS",
-  "kayit_sayisi": 783,
+  "kayit_sayisi": 784,
   "ilk_tarih": "2023-10-19",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 783,
+    "mevcut_bar_sayisi": 784,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:03:02+00:00",
     "kaynakta_donen_bar_sayisi": 736,
@@ -6274,9 +6274,17 @@
       "tarih": "2026-12-02",
       "acilis": 1.52,
       "yuksek": 1.54,
-      "dusuk": 1.49,
-      "kapanis": 1.5,
-      "hacim": 9884128
+      "dusuk": 1.47,
+      "kapanis": 1.47,
+      "hacim": 12746962
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 1.47,
+      "yuksek": 1.51,
+      "dusuk": 1.45,
+      "kapanis": 1.46,
+      "hacim": 12833955
     }
   ]
 }

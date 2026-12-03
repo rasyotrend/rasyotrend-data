@@ -2,12 +2,12 @@
   "hisse_kodu": "TARKM",
   "hisse_sektor": "Gübre ve Zirai Ürünler",
   "kaynak_sembol": "BIST:TARKM",
-  "kayit_sayisi": 810,
+  "kayit_sayisi": 811,
   "ilk_tarih": "2023-09-12",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 810,
+    "mevcut_bar_sayisi": 811,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:13:20+00:00",
     "kaynakta_donen_bar_sayisi": 763,
@@ -6491,8 +6491,16 @@
       "acilis": 311.25,
       "yuksek": 313.5,
       "dusuk": 303.75,
-      "kapanis": 306.25,
-      "hacim": 47278
+      "kapanis": 307.75,
+      "hacim": 61516
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 309.5,
+      "yuksek": 309.5,
+      "dusuk": 297.5,
+      "kapanis": 297.5,
+      "hacim": 64399
     }
   ]
 }

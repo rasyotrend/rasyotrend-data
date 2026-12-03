@@ -2,12 +2,12 @@
   "hisse_kodu": "BIGTK",
   "hisse_sektor": "Medya",
   "kaynak_sembol": "BIST:BIGTK",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:46+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 43.02,
       "yuksek": 43.44,
-      "dusuk": 40.68,
-      "kapanis": 41.34,
-      "hacim": 1217641
+      "dusuk": 39.8,
+      "kapanis": 40,
+      "hacim": 1852943
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 40.1,
+      "yuksek": 42.9,
+      "dusuk": 40.1,
+      "kapanis": 41.7,
+      "hacim": 1955033
     }
   ]
 }

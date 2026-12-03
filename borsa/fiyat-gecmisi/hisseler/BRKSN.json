@@ -2,12 +2,12 @@
   "hisse_kodu": "BRKSN",
   "hisse_sektor": "Bina Malzemeleri",
   "kaynak_sembol": "BIST:BRKSN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:07+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 5.15,
       "yuksek": 5.19,
-      "dusuk": 5.11,
-      "kapanis": 5.16,
-      "hacim": 95500
+      "dusuk": 5.09,
+      "kapanis": 5.12,
+      "hacim": 115320
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 5.12,
+      "yuksek": 5.2,
+      "dusuk": 4.96,
+      "kapanis": 5.03,
+      "hacim": 85914
     }
   ]
 }

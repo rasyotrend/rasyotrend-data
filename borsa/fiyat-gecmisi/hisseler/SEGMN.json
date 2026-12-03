@@ -2,12 +2,12 @@
   "hisse_kodu": "SEGMN",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:SEGMN",
-  "kayit_sayisi": 607,
+  "kayit_sayisi": 608,
   "ilk_tarih": "2024-07-04",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 607,
+    "mevcut_bar_sayisi": 608,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:12:12+00:00",
     "kaynakta_donen_bar_sayisi": 560,
@@ -4865,10 +4865,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 15.35,
-      "yuksek": 16.35,
+      "yuksek": 16.45,
       "dusuk": 14.65,
-      "kapanis": 16.08,
-      "hacim": 6142033
+      "kapanis": 16.32,
+      "hacim": 7970722
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 16.09,
+      "yuksek": 17.5,
+      "dusuk": 15.74,
+      "kapanis": 16.22,
+      "hacim": 6699900
     }
   ]
 }

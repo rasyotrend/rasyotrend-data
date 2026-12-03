@@ -2,12 +2,12 @@
   "hisse_kodu": "AVGYO",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:AVGYO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:12+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 15.55,
       "yuksek": 15.67,
-      "dusuk": 15.42,
-      "kapanis": 15.49,
-      "hacim": 169365
+      "dusuk": 15.3,
+      "kapanis": 15.39,
+      "hacim": 327953
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 15.4,
+      "yuksek": 15.49,
+      "dusuk": 14.89,
+      "kapanis": 15.01,
+      "hacim": 314993
     }
   ]
 }

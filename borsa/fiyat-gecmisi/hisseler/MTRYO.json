@@ -2,12 +2,12 @@
   "hisse_kodu": "MTRYO",
   "hisse_sektor": "Menkul Kıymet Yat. Ort.",
   "kaynak_sembol": "BIST:MTRYO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:18+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 6.24,
       "yuksek": 6.26,
-      "dusuk": 6.17,
-      "kapanis": 6.17,
-      "hacim": 19396
+      "dusuk": 6.09,
+      "kapanis": 6.09,
+      "hacim": 90956
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 6.14,
+      "yuksek": 6.28,
+      "dusuk": 5.92,
+      "kapanis": 6,
+      "hacim": 133986
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "BALAT",
   "hisse_sektor": "Otomotiv Yan Sanayi",
   "kaynak_sembol": "BIST:BALAT",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-08",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:25+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 47.5,
       "yuksek": 47.5,
-      "dusuk": 47.12,
-      "kapanis": 47.12,
-      "hacim": 5652
+      "dusuk": 46.66,
+      "kapanis": 46.66,
+      "hacim": 9536
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 46,
+      "yuksek": 46,
+      "dusuk": 45,
+      "kapanis": 46,
+      "hacim": 27383
     }
   ]
 }

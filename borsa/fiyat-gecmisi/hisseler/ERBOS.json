@@ -2,12 +2,12 @@
   "hisse_kodu": "ERBOS",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:ERBOS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:25+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 89,
       "yuksek": 89.7,
-      "dusuk": 87.5,
+      "dusuk": 87.2,
       "kapanis": 87.5,
-      "hacim": 11968
+      "hacim": 19801
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 87.55,
+      "yuksek": 88.05,
+      "dusuk": 84.4,
+      "kapanis": 84.85,
+      "hacim": 38797
     }
   ]
 }

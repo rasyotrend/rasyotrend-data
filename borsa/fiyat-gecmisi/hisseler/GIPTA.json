@@ -2,12 +2,12 @@
   "hisse_kodu": "GIPTA",
   "hisse_sektor": "Kağıt Ürünleri",
   "kaynak_sembol": "BIST:GIPTA",
-  "kayit_sayisi": 808,
+  "kayit_sayisi": 809,
   "ilk_tarih": "2023-09-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 808,
+    "mevcut_bar_sayisi": 809,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:06:06+00:00",
     "kaynakta_donen_bar_sayisi": 761,
@@ -6474,9 +6474,17 @@
       "tarih": "2026-12-02",
       "acilis": 23.86,
       "yuksek": 23.86,
-      "dusuk": 22.86,
-      "kapanis": 22.94,
-      "hacim": 736709
+      "dusuk": 22.54,
+      "kapanis": 22.6,
+      "hacim": 1005601
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 22.62,
+      "yuksek": 23.5,
+      "dusuk": 21.92,
+      "kapanis": 21.92,
+      "hacim": 1993787
     }
   ]
 }

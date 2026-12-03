@@ -2,12 +2,12 @@
   "hisse_kodu": "BAKAB",
   "hisse_sektor": "Kağıt Ürünleri",
   "kaynak_sembol": "BIST:BAKAB",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:25+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 24.66,
       "yuksek": 25.12,
-      "dusuk": 24.54,
-      "kapanis": 24.7,
-      "hacim": 202940
+      "dusuk": 24.5,
+      "kapanis": 24.68,
+      "hacim": 302485
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 26.38,
+      "yuksek": 26.42,
+      "dusuk": 23.88,
+      "kapanis": 24.2,
+      "hacim": 650019
     }
   ]
 }

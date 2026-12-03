@@ -2,12 +2,12 @@
   "hisse_kodu": "GLRMK",
   "hisse_sektor": "Bayındırlık ve İmar",
   "kaynak_sembol": "BIST:GLRMK",
-  "kayit_sayisi": 470,
+  "kayit_sayisi": 471,
   "ilk_tarih": "2025-01-17",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 470,
+    "mevcut_bar_sayisi": 471,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:57+00:00",
     "kaynakta_donen_bar_sayisi": 423,
@@ -3770,9 +3770,17 @@
       "tarih": "2026-12-02",
       "acilis": 118.9,
       "yuksek": 119,
-      "dusuk": 116.6,
-      "kapanis": 116.8,
-      "hacim": 972756
+      "dusuk": 115,
+      "kapanis": 115.8,
+      "hacim": 1659586
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 116.1,
+      "yuksek": 117.4,
+      "dusuk": 114,
+      "kapanis": 114,
+      "hacim": 1425882
     }
   ]
 }

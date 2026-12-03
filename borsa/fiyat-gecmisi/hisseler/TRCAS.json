@@ -2,12 +2,12 @@
   "hisse_kodu": "TRCAS",
   "hisse_sektor": "Petrol",
   "kaynak_sembol": "BIST:TRCAS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:39+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 39.48,
       "yuksek": 39.64,
-      "dusuk": 38.36,
-      "kapanis": 38.74,
-      "hacim": 186437
+      "dusuk": 38.2,
+      "kapanis": 38.2,
+      "hacim": 315332
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 38.64,
+      "yuksek": 38.64,
+      "dusuk": 35.3,
+      "kapanis": 35.3,
+      "hacim": 1900946
     }
   ]
 }

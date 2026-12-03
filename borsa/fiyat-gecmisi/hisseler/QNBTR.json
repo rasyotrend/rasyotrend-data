@@ -2,12 +2,12 @@
   "hisse_kodu": "QNBTR",
   "hisse_sektor": "Banka",
   "kaynak_sembol": "BIST:QNBTR",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-06-25",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:00:32+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 136,
       "yuksek": 136,
-      "dusuk": 135,
-      "kapanis": 135,
-      "hacim": 3394
+      "dusuk": 132.4,
+      "kapanis": 132.4,
+      "hacim": 4701
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 131.3,
+      "yuksek": 131.3,
+      "dusuk": 130.8,
+      "kapanis": 130.8,
+      "hacim": 6375
     }
   ]
 }

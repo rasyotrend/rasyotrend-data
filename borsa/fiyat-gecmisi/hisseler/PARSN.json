@@ -2,12 +2,12 @@
   "hisse_kodu": "PARSN",
   "hisse_sektor": "Otomotiv Yan Sanayi",
   "kaynak_sembol": "BIST:PARSN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:11:15+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 47.28,
       "yuksek": 47.3,
       "dusuk": 46.28,
-      "kapanis": 47.06,
-      "hacim": 76579
+      "kapanis": 46.78,
+      "hacim": 106024
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 46.76,
+      "yuksek": 47.46,
+      "dusuk": 44.54,
+      "kapanis": 45.2,
+      "hacim": 184068
     }
   ]
 }

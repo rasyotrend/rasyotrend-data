@@ -2,12 +2,12 @@
   "hisse_kodu": "EKIZ",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:EKIZ",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:53+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 36,
-      "yuksek": 36.08,
+      "yuksek": 37.02,
       "dusuk": 34.12,
-      "kapanis": 36.08,
-      "hacim": 8693
+      "kapanis": 37.02,
+      "hacim": 16668
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 34.46,
+      "yuksek": 36.94,
+      "dusuk": 34.46,
+      "kapanis": 36,
+      "hacim": 8386
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "METRO",
   "hisse_sektor": "Yatırım Şirketleri",
   "kaynak_sembol": "BIST:METRO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:03+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 8.54,
       "yuksek": 8.71,
-      "dusuk": 8.54,
-      "kapanis": 8.6,
-      "hacim": 1266081
+      "dusuk": 8.49,
+      "kapanis": 8.59,
+      "hacim": 2125761
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 8.59,
+      "yuksek": 8.71,
+      "dusuk": 8.33,
+      "kapanis": 8.54,
+      "hacim": 9309137
     }
   ]
 }

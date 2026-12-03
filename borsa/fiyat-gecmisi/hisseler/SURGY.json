@@ -2,12 +2,12 @@
   "hisse_kodu": "SURGY",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:SURGY",
-  "kayit_sayisi": 743,
+  "kayit_sayisi": 744,
   "ilk_tarih": "2023-12-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 743,
+    "mevcut_bar_sayisi": 744,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:12:54+00:00",
     "kaynakta_donen_bar_sayisi": 696,
@@ -5954,9 +5954,17 @@
       "tarih": "2026-12-02",
       "acilis": 15.07,
       "yuksek": 15.1,
-      "dusuk": 14.65,
-      "kapanis": 14.69,
-      "hacim": 501904
+      "dusuk": 14.5,
+      "kapanis": 14.5,
+      "hacim": 810248
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 14.64,
+      "yuksek": 14.93,
+      "dusuk": 14.31,
+      "kapanis": 14.36,
+      "hacim": 1608464
     }
   ]
 }

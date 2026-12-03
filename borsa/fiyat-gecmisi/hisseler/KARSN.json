@@ -2,12 +2,12 @@
   "hisse_kodu": "KARSN",
   "hisse_sektor": "Otomotiv",
   "kaynak_sembol": "BIST:KARSN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:07:57+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 7.03,
       "yuksek": 7.26,
-      "dusuk": 7,
-      "kapanis": 7.06,
-      "hacim": 8471167
+      "dusuk": 6.92,
+      "kapanis": 6.98,
+      "hacim": 10971193
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 7,
+      "yuksek": 7.04,
+      "dusuk": 6.81,
+      "kapanis": 6.81,
+      "hacim": 4637183
     }
   ]
 }

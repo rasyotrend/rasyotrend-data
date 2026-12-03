@@ -2,12 +2,12 @@
   "hisse_kodu": "MARTI",
   "hisse_sektor": "Lokanta ve Oteller",
   "kaynak_sembol": "BIST:MARTI",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:09:41+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 1.02,
       "yuksek": 1.03,
-      "dusuk": 1,
-      "kapanis": 1.01,
-      "hacim": 26271874
+      "dusuk": 0.99,
+      "kapanis": 0.99,
+      "hacim": 50859134
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 0.99,
+      "yuksek": 1.01,
+      "dusuk": 0.96,
+      "kapanis": 0.98,
+      "hacim": 78768153
     }
   ]
 }

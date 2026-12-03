@@ -2,12 +2,12 @@
   "hisse_kodu": "MRGYO",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:MRGYO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:18+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 1.01,
       "yuksek": 1.01,
-      "dusuk": 0.99,
-      "kapanis": 1,
-      "hacim": 31903491
+      "dusuk": 0.98,
+      "kapanis": 0.98,
+      "hacim": 41408792
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 0.99,
+      "yuksek": 1,
+      "dusuk": 0.96,
+      "kapanis": 0.96,
+      "hacim": 42296642
     }
   ]
 }

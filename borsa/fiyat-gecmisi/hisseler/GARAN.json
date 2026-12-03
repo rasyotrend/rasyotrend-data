@@ -2,12 +2,12 @@
   "hisse_kodu": "GARAN",
   "hisse_sektor": "Banka",
   "kaynak_sembol": "BIST:GARAN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:57+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 141,
       "yuksek": 144,
       "dusuk": 139.8,
-      "kapanis": 142.8,
-      "hacim": 15538591
+      "kapanis": 143,
+      "hacim": 21133903
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 143.7,
+      "yuksek": 143.7,
+      "dusuk": 140,
+      "kapanis": 140,
+      "hacim": 19529894
     }
   ]
 }

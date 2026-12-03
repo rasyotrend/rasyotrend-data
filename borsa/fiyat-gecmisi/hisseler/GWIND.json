@@ -2,12 +2,12 @@
   "hisse_kodu": "GWIND",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:GWIND",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:06:47+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 17.99,
       "yuksek": 17.99,
       "dusuk": 17.52,
-      "kapanis": 17.73,
-      "hacim": 685588
+      "kapanis": 17.75,
+      "hacim": 919004
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 17.75,
+      "yuksek": 17.9,
+      "dusuk": 17.41,
+      "kapanis": 17.45,
+      "hacim": 557288
     }
   ]
 }

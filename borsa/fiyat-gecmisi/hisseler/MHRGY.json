@@ -2,12 +2,12 @@
   "hisse_kodu": "MHRGY",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:MHRGY",
-  "kayit_sayisi": 784,
+  "kayit_sayisi": 785,
   "ilk_tarih": "2023-10-18",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 784,
+    "mevcut_bar_sayisi": 785,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:10:04+00:00",
     "kaynakta_donen_bar_sayisi": 737,
@@ -6281,10 +6281,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 1.94,
-      "yuksek": 2.01,
+      "yuksek": 2.13,
       "dusuk": 1.9,
-      "kapanis": 2.01,
-      "hacim": 8893369
+      "kapanis": 2.08,
+      "hacim": 18046198
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2.06,
+      "yuksek": 2.18,
+      "dusuk": 2.05,
+      "kapanis": 2.05,
+      "hacim": 11269145
     }
   ]
 }

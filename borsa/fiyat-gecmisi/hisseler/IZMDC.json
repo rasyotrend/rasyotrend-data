@@ -2,12 +2,12 @@
   "hisse_kodu": "IZMDC",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:IZMDC",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:07:54+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 6.56,
-      "yuksek": 6.72,
+      "yuksek": 6.78,
       "dusuk": 6.5,
-      "kapanis": 6.7,
-      "hacim": 2471267
+      "kapanis": 6.69,
+      "hacim": 3934981
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 6.74,
+      "yuksek": 6.78,
+      "dusuk": 6.53,
+      "kapanis": 6.72,
+      "hacim": 3284157
     }
   ]
 }

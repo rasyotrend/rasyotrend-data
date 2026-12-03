@@ -2,12 +2,12 @@
   "hisse_kodu": "BIMAS",
   "hisse_sektor": "Perakende Ticaret",
   "kaynak_sembol": "BIST:BIMAS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:51+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 371.5,
       "yuksek": 376.25,
       "dusuk": 369.25,
-      "kapanis": 371.5,
-      "hacim": 7994320
+      "kapanis": 370,
+      "hacim": 10455370
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 371.25,
+      "yuksek": 374.25,
+      "dusuk": 365.5,
+      "kapanis": 365.75,
+      "hacim": 9468782
     }
   ]
 }

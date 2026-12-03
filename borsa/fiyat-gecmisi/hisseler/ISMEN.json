@@ -2,12 +2,12 @@
   "hisse_kodu": "ISMEN",
   "hisse_sektor": "Aracı Kurumlar",
   "kaynak_sembol": "BIST:ISMEN",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:00:32+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 25.5,
       "yuksek": 25.5,
-      "dusuk": 25.04,
+      "dusuk": 25,
       "kapanis": 25.14,
-      "hacim": 1369869
+      "hacim": 1934838
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 25.22,
+      "yuksek": 25.28,
+      "dusuk": 24.48,
+      "kapanis": 24.48,
+      "hacim": 2876377
     }
   ]
 }

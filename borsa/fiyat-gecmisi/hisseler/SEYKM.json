@@ -2,12 +2,12 @@
   "hisse_kodu": "SEYKM",
   "hisse_sektor": "İlaç&Sağlık",
   "kaynak_sembol": "BIST:SEYKM",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:12:34+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 2.44,
       "yuksek": 2.48,
       "dusuk": 2.34,
-      "kapanis": 2.41,
-      "hacim": 709526
+      "kapanis": 2.38,
+      "hacim": 836627
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2.37,
+      "yuksek": 2.38,
+      "dusuk": 2.31,
+      "kapanis": 2.32,
+      "hacim": 357137
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "ATLAS",
   "hisse_sektor": "Menkul Kıymet Yat. Ort.",
   "kaynak_sembol": "BIST:ATLAS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:01:56+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 4.33,
       "yuksek": 4.38,
-      "dusuk": 4.23,
-      "kapanis": 4.25,
-      "hacim": 242865
+      "dusuk": 4.22,
+      "kapanis": 4.23,
+      "hacim": 281661
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 4.23,
+      "yuksek": 4.3,
+      "dusuk": 3.96,
+      "kapanis": 4.11,
+      "hacim": 565519
     }
   ]
 }

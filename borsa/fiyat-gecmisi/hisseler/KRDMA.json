@@ -2,12 +2,12 @@
   "hisse_kodu": "KRDMA",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:KRDMA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:08:54+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 31.32,
       "yuksek": 31.46,
-      "dusuk": 30.82,
-      "kapanis": 31,
-      "hacim": 742676
+      "dusuk": 30.76,
+      "kapanis": 30.88,
+      "hacim": 1174117
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 31.08,
+      "yuksek": 31.18,
+      "dusuk": 29.92,
+      "kapanis": 29.98,
+      "hacim": 1426542
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "KUTPO",
   "hisse_sektor": "Diğer İmalat",
   "kaynak_sembol": "BIST:KUTPO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:08:59+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 53.9,
-      "yuksek": 53.9,
-      "dusuk": 52.6,
-      "kapanis": 52.75,
-      "hacim": 63082
+      "yuksek": 57.7,
+      "dusuk": 52.5,
+      "kapanis": 54,
+      "hacim": 206194
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 54.3,
+      "yuksek": 55.5,
+      "dusuk": 53.8,
+      "kapanis": 54.05,
+      "hacim": 67843
     }
   ]
 }

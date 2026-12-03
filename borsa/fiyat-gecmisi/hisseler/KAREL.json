@@ -2,12 +2,12 @@
   "hisse_kodu": "KAREL",
   "hisse_sektor": "İletişim ve Savunma",
   "kaynak_sembol": "BIST:KAREL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:07:56+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 3.94,
       "yuksek": 3.99,
-      "dusuk": 3.92,
-      "kapanis": 3.94,
-      "hacim": 1955869
+      "dusuk": 3.9,
+      "kapanis": 3.9,
+      "hacim": 3067932
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 3.94,
+      "yuksek": 4.21,
+      "dusuk": 3.9,
+      "kapanis": 3.98,
+      "hacim": 8381968
     }
   ]
 }

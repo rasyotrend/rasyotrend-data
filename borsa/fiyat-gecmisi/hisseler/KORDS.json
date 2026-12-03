@@ -2,12 +2,12 @@
   "hisse_kodu": "KORDS",
   "hisse_sektor": "Otomotiv Yan Sanayi",
   "kaynak_sembol": "BIST:KORDS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:08:52+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 2.25,
-      "yuksek": 2.27,
+      "yuksek": 2.35,
       "dusuk": 2.23,
+      "kapanis": 2.34,
+      "hacim": 27367212
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2.32,
+      "yuksek": 2.35,
+      "dusuk": 2.26,
       "kapanis": 2.26,
-      "hacim": 7480148
+      "hacim": 14270171
     }
   ]
 }

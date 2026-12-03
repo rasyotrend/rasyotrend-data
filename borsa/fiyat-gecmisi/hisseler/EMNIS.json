@@ -2,12 +2,12 @@
   "hisse_kodu": "EMNIS",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:EMNIS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:01+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 140,
       "yuksek": 140,
-      "dusuk": 139.8,
-      "kapanis": 139.8,
-      "hacim": 1304
+      "dusuk": 135,
+      "kapanis": 135,
+      "hacim": 1683
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 135,
+      "yuksek": 135,
+      "dusuk": 133,
+      "kapanis": 133,
+      "hacim": 1811
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "HOROZ",
   "hisse_sektor": "Ulaştırma",
   "kaynak_sembol": "BIST:HOROZ",
-  "kayit_sayisi": 623,
+  "kayit_sayisi": 624,
   "ilk_tarih": "2024-06-07",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 623,
+    "mevcut_bar_sayisi": 624,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:06:57+00:00",
     "kaynakta_donen_bar_sayisi": 576,
@@ -4995,8 +4995,16 @@
       "acilis": 32.74,
       "yuksek": 33.04,
       "dusuk": 32.4,
-      "kapanis": 32.5,
-      "hacim": 346395
+      "kapanis": 32.78,
+      "hacim": 542392
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 32.78,
+      "yuksek": 33.5,
+      "dusuk": 32.2,
+      "kapanis": 32.3,
+      "hacim": 617826
     }
   ]
 }

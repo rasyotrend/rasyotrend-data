@@ -2,12 +2,12 @@
   "hisse_kodu": "OYYAT",
   "hisse_sektor": "Aracı Kurumlar",
   "kaynak_sembol": "BIST:OYYAT",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:55+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 22.6,
       "yuksek": 22.6,
-      "dusuk": 22.1,
-      "kapanis": 22.28,
-      "hacim": 357961
+      "dusuk": 21.48,
+      "kapanis": 21.48,
+      "hacim": 636991
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 21.54,
+      "yuksek": 21.94,
+      "dusuk": 21,
+      "kapanis": 21,
+      "hacim": 442297
     }
   ]
 }

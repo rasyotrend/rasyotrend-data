@@ -2,12 +2,12 @@
   "hisse_kodu": "EMPAE",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:EMPAE",
-  "kayit_sayisi": 191,
+  "kayit_sayisi": 192,
   "ilk_tarih": "2026-02-26",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 191,
+    "mevcut_bar_sayisi": 192,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:58:40+00:00",
     "kaynakta_donen_bar_sayisi": 144,
@@ -1538,9 +1538,17 @@
       "tarih": "2026-12-02",
       "acilis": 33.4,
       "yuksek": 33.62,
-      "dusuk": 31.92,
-      "kapanis": 31.94,
-      "hacim": 1312662
+      "dusuk": 31,
+      "kapanis": 31.5,
+      "hacim": 1854180
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 31.8,
+      "yuksek": 32.78,
+      "dusuk": 31.36,
+      "kapanis": 31.64,
+      "hacim": 2149817
     }
   ]
 }

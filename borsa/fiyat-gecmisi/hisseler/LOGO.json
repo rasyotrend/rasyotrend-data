@@ -2,12 +2,12 @@
   "hisse_kodu": "LOGO",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:LOGO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:09:29+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 119.7,
-      "yuksek": 123,
+      "yuksek": 124,
       "dusuk": 118.9,
-      "kapanis": 122,
-      "hacim": 297154
+      "kapanis": 122.2,
+      "hacim": 472506
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 122.4,
+      "yuksek": 125,
+      "dusuk": 120.3,
+      "kapanis": 125,
+      "hacim": 307309
     }
   ]
 }

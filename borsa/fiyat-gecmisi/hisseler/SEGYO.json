@@ -2,12 +2,12 @@
   "hisse_kodu": "SEGYO",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:SEGYO",
-  "kayit_sayisi": 1123,
+  "kayit_sayisi": 1124,
   "ilk_tarih": "2022-06-07",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1123,
+    "mevcut_bar_sayisi": 1124,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:12:14+00:00",
     "kaynakta_donen_bar_sayisi": 1076,
@@ -8993,10 +8993,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 2.45,
-      "yuksek": 2.62,
+      "yuksek": 2.68,
       "dusuk": 2.43,
-      "kapanis": 2.6,
-      "hacim": 6958975
+      "kapanis": 2.55,
+      "hacim": 15873730
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 2.56,
+      "yuksek": 2.65,
+      "dusuk": 2.5,
+      "kapanis": 2.51,
+      "hacim": 9402038
     }
   ]
 }

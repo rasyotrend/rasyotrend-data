@@ -2,12 +2,12 @@
   "hisse_kodu": "ZGYO",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:ZGYO",
-  "kayit_sayisi": 220,
+  "kayit_sayisi": 221,
   "ilk_tarih": "2026-01-16",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 220,
+    "mevcut_bar_sayisi": 221,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:58:57+00:00",
     "kaynakta_donen_bar_sayisi": 173,
@@ -1770,9 +1770,17 @@
       "tarih": "2026-12-02",
       "acilis": 14.42,
       "yuksek": 14.63,
-      "dusuk": 14.01,
-      "kapanis": 14.13,
-      "hacim": 2138776
+      "dusuk": 14,
+      "kapanis": 14.18,
+      "hacim": 2619548
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 14.15,
+      "yuksek": 14.47,
+      "dusuk": 13.59,
+      "kapanis": 13.65,
+      "hacim": 3736343
     }
   ]
 }

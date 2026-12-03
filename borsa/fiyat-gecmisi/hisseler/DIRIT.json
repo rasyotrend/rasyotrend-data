@@ -2,12 +2,12 @@
   "hisse_kodu": "DIRIT",
   "hisse_sektor": "Tekstil Ürünleri",
   "kaynak_sembol": "BIST:DIRIT",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-09",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:18+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 16.95,
       "yuksek": 17.22,
-      "dusuk": 16.95,
-      "kapanis": 17.22,
-      "hacim": 35127
+      "dusuk": 16.01,
+      "kapanis": 16.01,
+      "hacim": 42593
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 16.85,
+      "yuksek": 16.85,
+      "dusuk": 15.52,
+      "kapanis": 15.52,
+      "hacim": 10200
     }
   ]
 }

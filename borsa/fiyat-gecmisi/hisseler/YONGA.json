@@ -2,12 +2,12 @@
   "hisse_kodu": "YONGA",
   "hisse_sektor": "Orman Ürünleri Ve Mobilya",
   "kaynak_sembol": "BIST:YONGA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:39+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 24.04,
       "yuksek": 24.04,
       "dusuk": 23.5,
-      "kapanis": 23.98,
-      "hacim": 5512
+      "kapanis": 24.04,
+      "hacim": 15592
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 22.4,
+      "yuksek": 24,
+      "dusuk": 22.4,
+      "kapanis": 23.82,
+      "hacim": 8955
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "GLRYH",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:GLRYH",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:06:14+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 1.19,
       "yuksek": 1.2,
       "dusuk": 1.12,
-      "kapanis": 1.16,
-      "hacim": 26545793
+      "kapanis": 1.13,
+      "hacim": 36096555
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 1.13,
+      "yuksek": 1.14,
+      "dusuk": 1.07,
+      "kapanis": 1.08,
+      "hacim": 25507035
     }
   ]
 }

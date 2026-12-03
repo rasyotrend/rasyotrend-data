@@ -2,12 +2,12 @@
   "hisse_kodu": "SUNTK",
   "hisse_sektor": "Giyim Eşyası",
   "kaynak_sembol": "BIST:SUNTK",
-  "kayit_sayisi": 1136,
+  "kayit_sayisi": 1137,
   "ilk_tarih": "2022-05-20",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1136,
+    "mevcut_bar_sayisi": 1137,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:12:51+00:00",
     "kaynakta_donen_bar_sayisi": 1089,
@@ -9099,8 +9099,16 @@
       "acilis": 13.97,
       "yuksek": 14.01,
       "dusuk": 13.66,
-      "kapanis": 13.92,
-      "hacim": 489482
+      "kapanis": 13.71,
+      "hacim": 643904
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 13.71,
+      "yuksek": 14.06,
+      "dusuk": 12.67,
+      "kapanis": 13.14,
+      "hacim": 1623661
     }
   ]
 }

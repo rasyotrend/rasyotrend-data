@@ -2,12 +2,12 @@
   "hisse_kodu": "RODRG",
   "hisse_sektor": "Giyim Eşyası",
   "kaynak_sembol": "BIST:RODRG",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:12:07+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 10.86,
       "yuksek": 11.11,
-      "dusuk": 10.8,
-      "kapanis": 10.81,
-      "hacim": 36010
+      "dusuk": 10.52,
+      "kapanis": 10.8,
+      "hacim": 59225
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 10.8,
+      "yuksek": 10.83,
+      "dusuk": 10.29,
+      "kapanis": 10.42,
+      "hacim": 89311
     }
   ]
 }

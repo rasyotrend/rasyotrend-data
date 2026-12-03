@@ -2,12 +2,12 @@
   "hisse_kodu": "YKBNK",
   "hisse_sektor": "Banka",
   "kaynak_sembol": "BIST:YKBNK",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:39+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 32.82,
       "yuksek": 33.16,
       "dusuk": 32.32,
-      "kapanis": 32.88,
-      "hacim": 140533710
+      "kapanis": 32.94,
+      "hacim": 194015139
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 33.08,
+      "yuksek": 33.38,
+      "dusuk": 32.5,
+      "kapanis": 32.72,
+      "hacim": 164696881
     }
   ]
 }

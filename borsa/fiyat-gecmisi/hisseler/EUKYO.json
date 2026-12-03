@@ -2,12 +2,12 @@
   "hisse_kodu": "EUKYO",
   "hisse_sektor": "Menkul Kıymet Yat. Ort.",
   "kaynak_sembol": "BIST:EUKYO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:30+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 8.42,
-      "yuksek": 8.46,
-      "dusuk": 8.28,
-      "kapanis": 8.39,
-      "hacim": 70796
+      "yuksek": 8.75,
+      "dusuk": 8.24,
+      "kapanis": 8.7,
+      "hacim": 190965
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 8.6,
+      "yuksek": 8.74,
+      "dusuk": 8.45,
+      "kapanis": 8.69,
+      "hacim": 166738
     }
   ]
 }

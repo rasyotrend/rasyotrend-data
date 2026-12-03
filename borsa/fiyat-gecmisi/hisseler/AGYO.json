@@ -2,12 +2,12 @@
   "hisse_kodu": "AGYO",
   "hisse_sektor": "Gayrimenkul Yat. Ort.",
   "kaynak_sembol": "BIST:AGYO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:00:58+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 5.69,
       "yuksek": 5.78,
-      "dusuk": 5.63,
-      "kapanis": 5.63,
-      "hacim": 25095
+      "dusuk": 5.57,
+      "kapanis": 5.57,
+      "hacim": 40494
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 5.57,
+      "yuksek": 5.6,
+      "dusuk": 5.49,
+      "kapanis": 5.52,
+      "hacim": 101344
     }
   ]
 }

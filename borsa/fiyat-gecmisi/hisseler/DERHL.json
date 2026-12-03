@@ -2,12 +2,12 @@
   "hisse_kodu": "DERHL",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:DERHL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:18+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 1.03,
       "yuksek": 1.04,
-      "dusuk": 1.01,
-      "kapanis": 1.02,
-      "hacim": 3271911
+      "dusuk": 1,
+      "kapanis": 1.01,
+      "hacim": 5431341
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 1.02,
+      "yuksek": 1.03,
+      "dusuk": 0.98,
+      "kapanis": 1,
+      "hacim": 6510787
     }
   ]
 }

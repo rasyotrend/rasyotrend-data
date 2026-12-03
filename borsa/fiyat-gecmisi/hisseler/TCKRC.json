@@ -2,12 +2,12 @@
   "hisse_kodu": "TCKRC",
   "hisse_sektor": "Metal Ana Sanayi",
   "kaynak_sembol": "BIST:TCKRC",
-  "kayit_sayisi": 574,
+  "kayit_sayisi": 575,
   "ilk_tarih": "2024-08-21",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 574,
+    "mevcut_bar_sayisi": 575,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:13:29+00:00",
     "kaynakta_donen_bar_sayisi": 527,
@@ -4602,9 +4602,17 @@
       "tarih": "2026-12-02",
       "acilis": 120.7,
       "yuksek": 120.7,
-      "dusuk": 115.1,
-      "kapanis": 115.7,
-      "hacim": 1424399
+      "dusuk": 114.7,
+      "kapanis": 115.1,
+      "hacim": 1751845
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 115.1,
+      "yuksek": 118,
+      "dusuk": 113.3,
+      "kapanis": 116.2,
+      "hacim": 3128612
     }
   ]
 }

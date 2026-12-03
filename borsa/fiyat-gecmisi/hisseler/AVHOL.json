@@ -2,12 +2,12 @@
   "hisse_kodu": "AVHOL",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:AVHOL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:12+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 22.5,
       "yuksek": 22.5,
       "dusuk": 21.72,
-      "kapanis": 21.84,
-      "hacim": 305320
+      "kapanis": 21.9,
+      "hacim": 442967
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 22.4,
+      "yuksek": 22.4,
+      "dusuk": 21.28,
+      "kapanis": 21.5,
+      "hacim": 425986
     }
   ]
 }

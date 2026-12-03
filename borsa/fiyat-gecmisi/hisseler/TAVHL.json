@@ -2,12 +2,12 @@
   "hisse_kodu": "TAVHL",
   "hisse_sektor": "Ulaştırma",
   "kaynak_sembol": "BIST:TAVHL",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:20+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 296.25,
-      "yuksek": 301.5,
+      "yuksek": 304.25,
       "dusuk": 293.5,
-      "kapanis": 300.75,
-      "hacim": 1689736
+      "kapanis": 303,
+      "hacim": 3049766
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 304.5,
+      "yuksek": 308,
+      "dusuk": 293,
+      "kapanis": 293,
+      "hacim": 3691074
     }
   ]
 }

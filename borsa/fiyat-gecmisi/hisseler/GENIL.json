@@ -2,12 +2,12 @@
   "hisse_kodu": "GENIL",
   "hisse_sektor": "İlaç&Sağlık",
   "kaynak_sembol": "BIST:GENIL",
-  "kayit_sayisi": 1336,
+  "kayit_sayisi": 1337,
   "ilk_tarih": "2021-08-05",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1336,
+    "mevcut_bar_sayisi": 1337,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:06:09+00:00",
     "kaynakta_donen_bar_sayisi": 1289,
@@ -10698,9 +10698,17 @@
       "tarih": "2026-12-02",
       "acilis": 4.42,
       "yuksek": 4.46,
-      "dusuk": 4.36,
-      "kapanis": 4.37,
-      "hacim": 24628367
+      "dusuk": 4.24,
+      "kapanis": 4.26,
+      "hacim": 37662678
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 4.28,
+      "yuksek": 4.42,
+      "dusuk": 4.25,
+      "kapanis": 4.35,
+      "hacim": 27725297
     }
   ]
 }

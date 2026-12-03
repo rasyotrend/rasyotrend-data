@@ -2,12 +2,12 @@
   "hisse_kodu": "FROTO",
   "hisse_sektor": "Otomotiv",
   "kaynak_sembol": "BIST:FROTO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:05:57+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 70,
       "yuksek": 70.05,
-      "dusuk": 68.8,
-      "kapanis": 69.25,
-      "hacim": 7190132
+      "dusuk": 68.65,
+      "kapanis": 68.85,
+      "hacim": 9755269
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 69.05,
+      "yuksek": 69.2,
+      "dusuk": 66.35,
+      "kapanis": 66.35,
+      "hacim": 11972508
     }
   ]
 }

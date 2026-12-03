@@ -2,12 +2,12 @@
   "hisse_kodu": "ECILC",
   "hisse_sektor": "İlaç&Sağlık",
   "kaynak_sembol": "BIST:ECILC",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:46+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 47.8,
       "yuksek": 47.8,
-      "dusuk": 46.6,
-      "kapanis": 46.64,
-      "hacim": 1338726
+      "dusuk": 46.3,
+      "kapanis": 46.54,
+      "hacim": 2049128
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 46.76,
+      "yuksek": 47.06,
+      "dusuk": 46.28,
+      "kapanis": 46.3,
+      "hacim": 1523572
     }
   ]
 }

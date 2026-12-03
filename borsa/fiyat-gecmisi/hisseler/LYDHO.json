@@ -2,12 +2,12 @@
   "hisse_kodu": "LYDHO",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:LYDHO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:09:31+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 11,
       "yuksek": 12.55,
       "dusuk": 10.67,
-      "kapanis": 12.06,
-      "hacim": 34925653
+      "kapanis": 11.69,
+      "hacim": 41173965
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 11.95,
+      "yuksek": 12.85,
+      "dusuk": 11.75,
+      "kapanis": 12.85,
+      "hacim": 6506159
     }
   ]
 }

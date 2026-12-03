@@ -2,12 +2,12 @@
   "hisse_kodu": "MNDRS",
   "hisse_sektor": "Tekstil Ürünleri",
   "kaynak_sembol": "BIST:MNDRS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:13+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 8.63,
       "yuksek": 8.64,
-      "dusuk": 8.5,
-      "kapanis": 8.5,
-      "hacim": 270842
+      "dusuk": 8.43,
+      "kapanis": 8.48,
+      "hacim": 403921
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 8.56,
+      "yuksek": 8.56,
+      "dusuk": 8.21,
+      "kapanis": 8.25,
+      "hacim": 637638
     }
   ]
 }

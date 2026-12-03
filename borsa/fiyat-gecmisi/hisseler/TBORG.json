@@ -2,12 +2,12 @@
   "hisse_kodu": "TBORG",
   "hisse_sektor": "İçecek",
   "kaynak_sembol": "BIST:TBORG",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:29+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 116.3,
       "yuksek": 116.3,
       "dusuk": 114.2,
-      "kapanis": 114.7,
-      "hacim": 31459
+      "kapanis": 114.6,
+      "hacim": 37960
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 114.6,
+      "yuksek": 115.3,
+      "dusuk": 112.7,
+      "kapanis": 112.7,
+      "hacim": 44387
     }
   ]
 }

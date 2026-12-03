@@ -2,12 +2,12 @@
   "hisse_kodu": "BESTE",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:BESTE",
-  "kayit_sayisi": 202,
+  "kayit_sayisi": 203,
   "ilk_tarih": "2026-02-11",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 202,
+    "mevcut_bar_sayisi": 203,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:58:36+00:00",
     "kaynakta_donen_bar_sayisi": 155,
@@ -1626,9 +1626,17 @@
       "tarih": "2026-12-02",
       "acilis": 15.46,
       "yuksek": 15.52,
-      "dusuk": 14.9,
-      "kapanis": 15.02,
-      "hacim": 2210681
+      "dusuk": 14.76,
+      "kapanis": 14.84,
+      "hacim": 3144010
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 14.75,
+      "yuksek": 15.24,
+      "dusuk": 14.41,
+      "kapanis": 14.46,
+      "hacim": 3427253
     }
   ]
 }

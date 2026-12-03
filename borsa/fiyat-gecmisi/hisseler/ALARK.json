@@ -2,12 +2,12 @@
   "hisse_kodu": "ALARK",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:ALARK",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:01:10+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 109,
       "yuksek": 111.5,
       "dusuk": 108.2,
-      "kapanis": 109.4,
-      "hacim": 2779001
+      "kapanis": 109.2,
+      "hacim": 3578880
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 109.2,
+      "yuksek": 110.1,
+      "dusuk": 107.2,
+      "kapanis": 107.8,
+      "hacim": 2211042
     }
   ]
 }

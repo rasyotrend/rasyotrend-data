@@ -2,12 +2,12 @@
   "hisse_kodu": "THYAO",
   "hisse_sektor": "Ulaştırma",
   "kaynak_sembol": "BIST:THYAO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:37+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 319,
       "yuksek": 320.25,
-      "dusuk": 316.5,
+      "dusuk": 314.75,
       "kapanis": 317.25,
-      "hacim": 14401301
+      "hacim": 21088079
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 318.75,
+      "yuksek": 321.75,
+      "dusuk": 316.75,
+      "kapanis": 319,
+      "hacim": 17338927
     }
   ]
 }

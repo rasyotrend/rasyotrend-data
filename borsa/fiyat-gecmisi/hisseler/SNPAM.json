@@ -2,12 +2,12 @@
   "hisse_kodu": "SNPAM",
   "hisse_sektor": "Tekstil Ürünleri",
   "kaynak_sembol": "BIST:SNPAM",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:12:49+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 15.09,
       "yuksek": 15.09,
-      "dusuk": 15.09,
+      "dusuk": 15.02,
       "kapanis": 15.09,
-      "hacim": 2839
+      "hacim": 3413
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 14.99,
+      "yuksek": 15.01,
+      "dusuk": 14.99,
+      "kapanis": 14.99,
+      "hacim": 6851
     }
   ]
 }

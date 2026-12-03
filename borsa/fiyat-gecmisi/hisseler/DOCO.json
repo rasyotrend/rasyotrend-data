@@ -2,12 +2,12 @@
   "hisse_kodu": "DOCO",
   "hisse_sektor": "Lokanta ve Oteller",
   "kaynak_sembol": "BIST:DOCO",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:04:21+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10787,8 +10787,16 @@
       "acilis": 12530,
       "yuksek": 12635,
       "dusuk": 12350,
-      "kapanis": 12350,
-      "hacim": 770
+      "kapanis": 12470,
+      "hacim": 1273
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 12470,
+      "yuksek": 12692.5,
+      "dusuk": 12470,
+      "kapanis": 12640,
+      "hacim": 2334
     }
   ]
 }

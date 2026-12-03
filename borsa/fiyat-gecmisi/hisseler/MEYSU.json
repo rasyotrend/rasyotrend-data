@@ -2,12 +2,12 @@
   "hisse_kodu": "MEYSU",
   "hisse_sektor": "İçecek",
   "kaynak_sembol": "BIST:MEYSU",
-  "kayit_sayisi": 223,
+  "kayit_sayisi": 224,
   "ilk_tarih": "2026-01-13",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 223,
+    "mevcut_bar_sayisi": 224,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:00+00:00",
     "kaynakta_donen_bar_sayisi": 176,
@@ -1794,9 +1794,17 @@
       "tarih": "2026-12-02",
       "acilis": 7.05,
       "yuksek": 7.12,
-      "dusuk": 6.97,
-      "kapanis": 6.99,
-      "hacim": 1630142
+      "dusuk": 6.9,
+      "kapanis": 6.94,
+      "hacim": 2423501
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 6.89,
+      "yuksek": 7.13,
+      "dusuk": 6.85,
+      "kapanis": 6.9,
+      "hacim": 5249692
     }
   ]
 }

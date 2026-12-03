@@ -2,12 +2,12 @@
   "hisse_kodu": "BOSSA",
   "hisse_sektor": "Tekstil Ürünleri",
   "kaynak_sembol": "BIST:BOSSA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:07+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10785,10 +10785,18 @@
     {
       "tarih": "2026-12-02",
       "acilis": 4.68,
-      "yuksek": 4.79,
+      "yuksek": 4.89,
       "dusuk": 4.68,
-      "kapanis": 4.68,
-      "hacim": 127900
+      "kapanis": 4.86,
+      "hacim": 208807
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 4.91,
+      "yuksek": 4.91,
+      "dusuk": 4.67,
+      "kapanis": 4.71,
+      "hacim": 116908
     }
   ]
 }

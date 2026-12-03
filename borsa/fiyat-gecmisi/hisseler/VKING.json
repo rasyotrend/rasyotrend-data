@@ -2,12 +2,12 @@
   "hisse_kodu": "VKING",
   "hisse_sektor": "Kağıt Ürünleri",
   "kaynak_sembol": "BIST:VKING",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:28+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 12.9,
       "yuksek": 12.95,
-      "dusuk": 12.26,
-      "kapanis": 12.26,
-      "hacim": 237830
+      "dusuk": 11.61,
+      "kapanis": 11.61,
+      "hacim": 725346
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 11.31,
+      "yuksek": 11.8,
+      "dusuk": 10.9,
+      "kapanis": 11.15,
+      "hacim": 493705
     }
   ]
 }

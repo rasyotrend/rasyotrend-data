@@ -2,12 +2,12 @@
   "hisse_kodu": "LIDFA",
   "hisse_sektor": "Faktoring",
   "kaynak_sembol": "BIST:LIDFA",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:09:31+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 1.52,
       "yuksek": 1.52,
-      "dusuk": 1.49,
+      "dusuk": 1.48,
       "kapanis": 1.49,
-      "hacim": 1585024
+      "hacim": 2344271
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 1.5,
+      "yuksek": 1.52,
+      "dusuk": 1.46,
+      "kapanis": 1.47,
+      "hacim": 8718967
     }
   ]
 }

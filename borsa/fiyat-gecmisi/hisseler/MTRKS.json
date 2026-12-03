@@ -2,12 +2,12 @@
   "hisse_kodu": "MTRKS",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:MTRKS",
-  "kayit_sayisi": 1347,
+  "kayit_sayisi": 1348,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-02",
+  "son_tarih": "2026-12-03",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1347,
+    "mevcut_bar_sayisi": 1348,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:10:18+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10786,9 +10786,17 @@
       "tarih": "2026-12-02",
       "acilis": 13.1,
       "yuksek": 13.2,
-      "dusuk": 12.46,
-      "kapanis": 12.57,
-      "hacim": 742272
+      "dusuk": 12.01,
+      "kapanis": 12.21,
+      "hacim": 1016007
+    },
+    {
+      "tarih": "2026-12-03",
+      "acilis": 12.21,
+      "yuksek": 12.46,
+      "dusuk": 11.85,
+      "kapanis": 12.13,
+      "hacim": 794196
     }
   ]
 }
