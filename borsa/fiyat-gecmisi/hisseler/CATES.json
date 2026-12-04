@@ -2,12 +2,12 @@
   "hisse_kodu": "CATES",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:CATES",
-  "kayit_sayisi": 749,
+  "kayit_sayisi": 750,
   "ilk_tarih": "2023-12-07",
-  "son_tarih": "2026-12-03",
+  "son_tarih": "2026-12-04",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 749,
+    "mevcut_bar_sayisi": 750,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:03:41+00:00",
     "kaynakta_donen_bar_sayisi": 701,
@@ -6005,6 +6005,14 @@
       "dusuk": 23.62,
       "kapanis": 23.72,
       "hacim": 1503013
+    },
+    {
+      "tarih": "2026-12-04",
+      "acilis": 23.88,
+      "yuksek": 25.3,
+      "dusuk": 22.22,
+      "kapanis": 24.86,
+      "hacim": 6764511
     }
   ]
 }

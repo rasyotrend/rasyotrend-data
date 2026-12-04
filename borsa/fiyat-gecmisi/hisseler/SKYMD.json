@@ -2,12 +2,12 @@
   "hisse_kodu": "SKYMD",
   "hisse_sektor": "Aracı Kurumlar",
   "kaynak_sembol": "BIST:SKYMD",
-  "kayit_sayisi": 750,
+  "kayit_sayisi": 751,
   "ilk_tarih": "2023-12-06",
-  "son_tarih": "2026-12-03",
+  "son_tarih": "2026-12-04",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 750,
+    "mevcut_bar_sayisi": 751,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:12:37+00:00",
     "kaynakta_donen_bar_sayisi": 702,
@@ -6013,6 +6013,14 @@
       "dusuk": 9.59,
       "kapanis": 9.62,
       "hacim": 1492457
+    },
+    {
+      "tarih": "2026-12-04",
+      "acilis": 9.62,
+      "yuksek": 9.65,
+      "dusuk": 9.3,
+      "kapanis": 9.32,
+      "hacim": 1012034
     }
   ]
 }

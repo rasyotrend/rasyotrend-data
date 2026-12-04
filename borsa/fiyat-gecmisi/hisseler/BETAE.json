@@ -2,12 +2,12 @@
   "hisse_kodu": "BETAE",
   "hisse_sektor": "Elektrik Malzemeleri",
   "kaynak_sembol": "BIST:BETAE",
-  "kayit_sayisi": 110,
+  "kayit_sayisi": 111,
   "ilk_tarih": "2026-07-01",
-  "son_tarih": "2026-12-03",
+  "son_tarih": "2026-12-04",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 110,
+    "mevcut_bar_sayisi": 111,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:58:09+00:00",
     "kaynakta_donen_bar_sayisi": 62,
@@ -893,6 +893,14 @@
       "dusuk": 41.84,
       "kapanis": 42.46,
       "hacim": 5488885
+    },
+    {
+      "tarih": "2026-12-04",
+      "acilis": 42,
+      "yuksek": 42.82,
+      "dusuk": 40.36,
+      "kapanis": 42.72,
+      "hacim": 4266114
     }
   ]
 }

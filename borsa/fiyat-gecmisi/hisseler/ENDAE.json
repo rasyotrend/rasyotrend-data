@@ -2,12 +2,12 @@
   "hisse_kodu": "ENDAE",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:ENDAE",
-  "kayit_sayisi": 452,
+  "kayit_sayisi": 453,
   "ilk_tarih": "2025-02-13",
-  "son_tarih": "2026-12-03",
+  "son_tarih": "2026-12-04",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 452,
+    "mevcut_bar_sayisi": 453,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:26+00:00",
     "kaynakta_donen_bar_sayisi": 404,
@@ -3629,6 +3629,14 @@
       "dusuk": 7.25,
       "kapanis": 7.36,
       "hacim": 2392091
+    },
+    {
+      "tarih": "2026-12-04",
+      "acilis": 7.36,
+      "yuksek": 7.36,
+      "dusuk": 7.1,
+      "kapanis": 7.17,
+      "hacim": 1700210
     }
   ]
 }

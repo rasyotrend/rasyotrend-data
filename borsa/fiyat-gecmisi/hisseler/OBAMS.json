@@ -2,12 +2,12 @@
   "hisse_kodu": "OBAMS",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:OBAMS",
-  "kayit_sayisi": 688,
+  "kayit_sayisi": 689,
   "ilk_tarih": "2024-03-01",
-  "son_tarih": "2026-12-03",
+  "son_tarih": "2026-12-04",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 688,
+    "mevcut_bar_sayisi": 689,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:10:46+00:00",
     "kaynakta_donen_bar_sayisi": 640,
@@ -5517,6 +5517,14 @@
       "dusuk": 3.05,
       "kapanis": 3.05,
       "hacim": 8750193
+    },
+    {
+      "tarih": "2026-12-04",
+      "acilis": 3.05,
+      "yuksek": 3.05,
+      "dusuk": 2.95,
+      "kapanis": 2.97,
+      "hacim": 11610847
     }
   ]
 }

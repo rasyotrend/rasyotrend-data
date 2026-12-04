@@ -2,12 +2,12 @@
   "hisse_kodu": "MEKAG",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:MEKAG",
-  "kayit_sayisi": 789,
+  "kayit_sayisi": 790,
   "ilk_tarih": "2023-10-12",
-  "son_tarih": "2026-12-03",
+  "son_tarih": "2026-12-04",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 789,
+    "mevcut_bar_sayisi": 790,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:09:44+00:00",
     "kaynakta_donen_bar_sayisi": 741,
@@ -6325,6 +6325,14 @@
       "dusuk": 1.3,
       "kapanis": 1.32,
       "hacim": 5341261
+    },
+    {
+      "tarih": "2026-12-04",
+      "acilis": 1.32,
+      "yuksek": 1.32,
+      "dusuk": 1.28,
+      "kapanis": 1.28,
+      "hacim": 4024581
     }
   ]
 }
