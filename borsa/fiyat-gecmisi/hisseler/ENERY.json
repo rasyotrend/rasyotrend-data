@@ -2,12 +2,12 @@
   "hisse_kodu": "ENERY",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:ENERY",
-  "kayit_sayisi": 826,
+  "kayit_sayisi": 827,
   "ilk_tarih": "2023-08-23",
-  "son_tarih": "2026-12-07",
+  "son_tarih": "2026-12-08",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 826,
+    "mevcut_bar_sayisi": 827,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:05:01+00:00",
     "kaynakta_donen_bar_sayisi": 776,
@@ -6621,6 +6621,14 @@
       "dusuk": 15.08,
       "kapanis": 15.24,
       "hacim": 25202237
+    },
+    {
+      "tarih": "2026-12-08",
+      "acilis": 15.24,
+      "yuksek": 15.39,
+      "dusuk": 15.24,
+      "kapanis": 15.34,
+      "hacim": 16618814
     }
   ]
 }

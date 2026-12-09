@@ -2,12 +2,12 @@
   "hisse_kodu": "METEN",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:METEN",
-  "kayit_sayisi": 94,
+  "kayit_sayisi": 95,
   "ilk_tarih": "2026-07-28",
-  "son_tarih": "2026-12-07",
+  "son_tarih": "2026-12-08",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 94,
+    "mevcut_bar_sayisi": 95,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:43+00:00",
     "kaynakta_donen_bar_sayisi": 44,
@@ -765,6 +765,14 @@
       "dusuk": 19.6,
       "kapanis": 19.63,
       "hacim": 3406408
+    },
+    {
+      "tarih": "2026-12-08",
+      "acilis": 19.63,
+      "yuksek": 19.86,
+      "dusuk": 19.53,
+      "kapanis": 19.6,
+      "hacim": 3075398
     }
   ]
 }

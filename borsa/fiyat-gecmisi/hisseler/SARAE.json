@@ -2,12 +2,12 @@
   "hisse_kodu": "SARAE",
   "hisse_sektor": "Elektrik Malzemeleri",
   "kaynak_sembol": "BIST:SARAE",
-  "kayit_sayisi": 101,
+  "kayit_sayisi": 102,
   "ilk_tarih": "2026-07-17",
-  "son_tarih": "2026-12-07",
+  "son_tarih": "2026-12-08",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 101,
+    "mevcut_bar_sayisi": 102,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:45+00:00",
     "kaynakta_donen_bar_sayisi": 51,
@@ -821,6 +821,14 @@
       "dusuk": 36.1,
       "kapanis": 38.34,
       "hacim": 19455543
+    },
+    {
+      "tarih": "2026-12-08",
+      "acilis": 40,
+      "yuksek": 41.4,
+      "dusuk": 36.66,
+      "kapanis": 37.28,
+      "hacim": 42246303
     }
   ]
 }

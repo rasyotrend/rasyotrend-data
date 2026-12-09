@@ -2,12 +2,12 @@
   "hisse_kodu": "BJKAS",
   "hisse_sektor": "Spor ve Eğlence sektörü",
   "kaynak_sembol": "BIST:BJKAS",
-  "kayit_sayisi": 1350,
+  "kayit_sayisi": 1351,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-07",
+  "son_tarih": "2026-12-08",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1350,
+    "mevcut_bar_sayisi": 1351,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:59+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10813,6 +10813,14 @@
       "dusuk": 1,
       "kapanis": 1.01,
       "hacim": 41616399
+    },
+    {
+      "tarih": "2026-12-08",
+      "acilis": 1.01,
+      "yuksek": 1.02,
+      "dusuk": 0.99,
+      "kapanis": 1.02,
+      "hacim": 29255419
     }
   ]
 }

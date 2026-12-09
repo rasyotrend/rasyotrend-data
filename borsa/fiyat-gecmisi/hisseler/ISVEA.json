@@ -2,12 +2,12 @@
   "hisse_kodu": "ISVEA",
   "hisse_sektor": "Bina Malzemeleri",
   "kaynak_sembol": "BIST:ISVEA",
-  "kayit_sayisi": 105,
+  "kayit_sayisi": 106,
   "ilk_tarih": "2026-07-10",
-  "son_tarih": "2026-12-07",
+  "son_tarih": "2026-12-08",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 105,
+    "mevcut_bar_sayisi": 106,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:50+00:00",
     "kaynakta_donen_bar_sayisi": 55,
@@ -853,6 +853,14 @@
       "dusuk": 20.74,
       "kapanis": 21.4,
       "hacim": 13787848
+    },
+    {
+      "tarih": "2026-12-08",
+      "acilis": 21.48,
+      "yuksek": 21.9,
+      "dusuk": 20.42,
+      "kapanis": 20.52,
+      "hacim": 9856576
     }
   ]
 }
