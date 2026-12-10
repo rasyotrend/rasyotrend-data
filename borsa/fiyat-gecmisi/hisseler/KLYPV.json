@@ -2,12 +2,12 @@
   "hisse_kodu": "KLYPV",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:KLYPV",
-  "kayit_sayisi": 455,
+  "kayit_sayisi": 456,
   "ilk_tarih": "2025-02-13",
-  "son_tarih": "2026-12-08",
+  "son_tarih": "2026-12-09",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 455,
+    "mevcut_bar_sayisi": 456,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:59:32+00:00",
     "kaynakta_donen_bar_sayisi": 404,
@@ -3653,6 +3653,14 @@
       "dusuk": 45.44,
       "kapanis": 46.16,
       "hacim": 524395
+    },
+    {
+      "tarih": "2026-12-09",
+      "acilis": 46.18,
+      "yuksek": 47.1,
+      "dusuk": 45.8,
+      "kapanis": 46.3,
+      "hacim": 434113
     }
   ]
 }

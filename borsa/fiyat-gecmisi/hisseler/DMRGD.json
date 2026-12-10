@@ -2,12 +2,12 @@
   "hisse_kodu": "DMRGD",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:DMRGD",
-  "kayit_sayisi": 801,
+  "kayit_sayisi": 802,
   "ilk_tarih": "2023-09-29",
-  "son_tarih": "2026-12-08",
+  "son_tarih": "2026-12-09",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 801,
+    "mevcut_bar_sayisi": 802,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:04:18+00:00",
     "kaynakta_donen_bar_sayisi": 750,
@@ -6421,6 +6421,14 @@
       "dusuk": 6.49,
       "kapanis": 6.58,
       "hacim": 37788761
+    },
+    {
+      "tarih": "2026-12-09",
+      "acilis": 6.59,
+      "yuksek": 6.91,
+      "dusuk": 6.43,
+      "kapanis": 6.8,
+      "hacim": 72134195
     }
   ]
 }
