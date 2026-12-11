@@ -2,12 +2,12 @@
   "hisse_kodu": "HUNER",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:HUNER",
-  "kayit_sayisi": 1201,
+  "kayit_sayisi": 1203,
   "ilk_tarih": "2022-02-21",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1201,
+    "mevcut_bar_sayisi": 1203,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:07:02+00:00",
     "kaynakta_donen_bar_sayisi": 1149,
@@ -9621,6 +9621,22 @@
       "dusuk": 3.74,
       "kapanis": 3.76,
       "hacim": 16462252
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 3.78,
+      "yuksek": 3.81,
+      "dusuk": 3.67,
+      "kapanis": 3.67,
+      "hacim": 23567290
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 3.65,
+      "yuksek": 3.8,
+      "dusuk": 3.6,
+      "kapanis": 3.79,
+      "hacim": 4586141
     }
   ]
 }

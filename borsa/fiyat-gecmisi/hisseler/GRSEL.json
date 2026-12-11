@@ -2,12 +2,12 @@
   "hisse_kodu": "GRSEL",
   "hisse_sektor": "Ulaştırma",
   "kaynak_sembol": "BIST:GRSEL",
-  "kayit_sayisi": 1189,
+  "kayit_sayisi": 1191,
   "ilk_tarih": "2022-03-09",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1189,
+    "mevcut_bar_sayisi": 1191,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:06:19+00:00",
     "kaynakta_donen_bar_sayisi": 1137,
@@ -9525,6 +9525,22 @@
       "dusuk": 209.3,
       "kapanis": 213.2,
       "hacim": 117028
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 212.8,
+      "yuksek": 215.1,
+      "dusuk": 210.7,
+      "kapanis": 212,
+      "hacim": 113352
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 212.1,
+      "yuksek": 212.1,
+      "dusuk": 205,
+      "kapanis": 207.5,
+      "hacim": 21255
     }
   ]
 }

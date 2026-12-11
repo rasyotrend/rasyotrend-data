@@ -2,12 +2,12 @@
   "hisse_kodu": "TSKB",
   "hisse_sektor": "Banka",
   "kaynak_sembol": "BIST:TSKB",
-  "kayit_sayisi": 1352,
+  "kayit_sayisi": 1354,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1352,
+    "mevcut_bar_sayisi": 1354,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:58+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10829,6 +10829,22 @@
       "dusuk": 8.55,
       "kapanis": 8.62,
       "hacim": 10868814
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 8.62,
+      "yuksek": 8.67,
+      "dusuk": 8.47,
+      "kapanis": 8.47,
+      "hacim": 36847851
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 8.45,
+      "yuksek": 8.45,
+      "dusuk": 8.26,
+      "kapanis": 8.31,
+      "hacim": 3296123
     }
   ]
 }

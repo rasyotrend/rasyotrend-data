@@ -2,12 +2,12 @@
   "hisse_kodu": "ANGEN",
   "hisse_sektor": "İlaç&Sağlık",
   "kaynak_sembol": "BIST:ANGEN",
-  "kayit_sayisi": 1287,
+  "kayit_sayisi": 1289,
   "ilk_tarih": "2021-10-21",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1287,
+    "mevcut_bar_sayisi": 1289,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:01:41+00:00",
     "kaynakta_donen_bar_sayisi": 1235,
@@ -10309,6 +10309,22 @@
       "dusuk": 5.85,
       "kapanis": 6.31,
       "hacim": 6043882
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 6.23,
+      "yuksek": 6.26,
+      "dusuk": 5.85,
+      "kapanis": 5.86,
+      "hacim": 2454701
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 5.92,
+      "yuksek": 6.29,
+      "dusuk": 5.89,
+      "kapanis": 6.05,
+      "hacim": 1498102
     }
   ]
 }

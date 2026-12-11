@@ -2,12 +2,12 @@
   "hisse_kodu": "USHOL",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:USHOL",
-  "kayit_sayisi": 1352,
+  "kayit_sayisi": 1354,
   "ilk_tarih": "2021-06-09",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1352,
+    "mevcut_bar_sayisi": 1354,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:08+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10829,6 +10829,22 @@
       "dusuk": 41.28,
       "kapanis": 43.98,
       "hacim": 800402
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 44.14,
+      "yuksek": 45.12,
+      "dusuk": 43.94,
+      "kapanis": 45,
+      "hacim": 797787
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 45,
+      "yuksek": 46.58,
+      "dusuk": 44.62,
+      "kapanis": 45.34,
+      "hacim": 115824
     }
   ]
 }

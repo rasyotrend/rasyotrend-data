@@ -2,12 +2,12 @@
   "hisse_kodu": "EBEBK",
   "hisse_sektor": "Giyim Eşyası",
   "kaynak_sembol": "BIST:EBEBK",
-  "kayit_sayisi": 818,
+  "kayit_sayisi": 820,
   "ilk_tarih": "2023-09-07",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 818,
+    "mevcut_bar_sayisi": 820,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:04:41+00:00",
     "kaynakta_donen_bar_sayisi": 766,
@@ -6557,6 +6557,22 @@
       "dusuk": 65.1,
       "kapanis": 65.5,
       "hacim": 260534
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 65.6,
+      "yuksek": 65.85,
+      "dusuk": 64.25,
+      "kapanis": 64.65,
+      "hacim": 163268
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 64.5,
+      "yuksek": 64.5,
+      "dusuk": 63.55,
+      "kapanis": 64.05,
+      "hacim": 24293
     }
   ]
 }

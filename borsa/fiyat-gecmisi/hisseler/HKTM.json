@@ -2,12 +2,12 @@
   "hisse_kodu": "HKTM",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:HKTM",
-  "kayit_sayisi": 1080,
+  "kayit_sayisi": 1082,
   "ilk_tarih": "2022-08-18",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1080,
+    "mevcut_bar_sayisi": 1082,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:06:55+00:00",
     "kaynakta_donen_bar_sayisi": 1028,
@@ -8653,6 +8653,22 @@
       "dusuk": 12.76,
       "kapanis": 13,
       "hacim": 2622115
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 13,
+      "yuksek": 13.14,
+      "dusuk": 12.64,
+      "kapanis": 12.9,
+      "hacim": 1724360
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 12.8,
+      "yuksek": 12.97,
+      "dusuk": 12.7,
+      "kapanis": 12.91,
+      "hacim": 131227
     }
   ]
 }

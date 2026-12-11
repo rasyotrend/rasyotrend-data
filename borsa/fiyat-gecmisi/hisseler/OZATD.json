@@ -2,12 +2,12 @@
   "hisse_kodu": "OZATD",
   "hisse_sektor": "Dayanıklı Tüketim",
   "kaynak_sembol": "BIST:OZATD",
-  "kayit_sayisi": 569,
+  "kayit_sayisi": 571,
   "ilk_tarih": "2024-09-05",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 569,
+    "mevcut_bar_sayisi": 571,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:00:28+00:00",
     "kaynakta_donen_bar_sayisi": 517,
@@ -4565,6 +4565,22 @@
       "dusuk": 83.15,
       "kapanis": 93.6,
       "hacim": 879570
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 93.55,
+      "yuksek": 100,
+      "dusuk": 90.3,
+      "kapanis": 96.75,
+      "hacim": 1174524
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 92.9,
+      "yuksek": 94.1,
+      "dusuk": 89.85,
+      "kapanis": 92.95,
+      "hacim": 252780
     }
   ]
 }

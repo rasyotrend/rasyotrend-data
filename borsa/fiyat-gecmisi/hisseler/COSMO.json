@@ -2,12 +2,12 @@
   "hisse_kodu": "COSMO",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:COSMO",
-  "kayit_sayisi": 1352,
+  "kayit_sayisi": 1354,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1352,
+    "mevcut_bar_sayisi": 1354,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:03:47+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10829,6 +10829,22 @@
       "dusuk": 61.1,
       "kapanis": 63.05,
       "hacim": 19630
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 62,
+      "yuksek": 65,
+      "dusuk": 62,
+      "kapanis": 63.35,
+      "hacim": 23065
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 63,
+      "yuksek": 64,
+      "dusuk": 61,
+      "kapanis": 63.65,
+      "hacim": 622
     }
   ]
 }

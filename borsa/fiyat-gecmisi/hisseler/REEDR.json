@@ -2,12 +2,12 @@
   "hisse_kodu": "REEDR",
   "hisse_sektor": "Bilişim ve Yazılım",
   "kaynak_sembol": "BIST:REEDR",
-  "kayit_sayisi": 808,
+  "kayit_sayisi": 810,
   "ilk_tarih": "2023-09-21",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 808,
+    "mevcut_bar_sayisi": 810,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:11:54+00:00",
     "kaynakta_donen_bar_sayisi": 756,
@@ -6477,6 +6477,22 @@
       "dusuk": 2.01,
       "kapanis": 2.07,
       "hacim": 12253499
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 2.06,
+      "yuksek": 2.16,
+      "dusuk": 2.04,
+      "kapanis": 2.08,
+      "hacim": 21513989
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 2.07,
+      "yuksek": 2.08,
+      "dusuk": 2.02,
+      "kapanis": 2.05,
+      "hacim": 2315559
     }
   ]
 }

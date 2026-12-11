@@ -2,12 +2,12 @@
   "hisse_kodu": "GUNDG",
   "hisse_sektor": "İçecek",
   "kaynak_sembol": "BIST:GUNDG",
-  "kayit_sayisi": 577,
+  "kayit_sayisi": 579,
   "ilk_tarih": "2024-08-22",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 577,
+    "mevcut_bar_sayisi": 579,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:06:42+00:00",
     "kaynakta_donen_bar_sayisi": 526,
@@ -4629,6 +4629,22 @@
       "dusuk": 64.55,
       "kapanis": 64.55,
       "hacim": 80833
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 60.55,
+      "yuksek": 71,
+      "dusuk": 60.55,
+      "kapanis": 70.05,
+      "hacim": 391059
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 65,
+      "yuksek": 65,
+      "dusuk": 65,
+      "kapanis": 65,
+      "hacim": 29057
     }
   ]
 }

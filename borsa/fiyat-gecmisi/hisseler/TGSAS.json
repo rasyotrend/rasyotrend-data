@@ -2,12 +2,12 @@
   "hisse_kodu": "TGSAS",
   "hisse_sektor": "Toptan Ticaret",
   "kaynak_sembol": "BIST:TGSAS",
-  "kayit_sayisi": 1352,
+  "kayit_sayisi": 1354,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1352,
+    "mevcut_bar_sayisi": 1354,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:13:37+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10829,6 +10829,22 @@
       "dusuk": 99.85,
       "kapanis": 101.9,
       "hacim": 565604
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 101,
+      "yuksek": 102,
+      "dusuk": 99.4,
+      "kapanis": 99.4,
+      "hacim": 662348
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 99,
+      "yuksek": 99,
+      "dusuk": 96.8,
+      "kapanis": 97.75,
+      "hacim": 33160
     }
   ]
 }

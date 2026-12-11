@@ -2,12 +2,12 @@
   "hisse_kodu": "ARASE",
   "hisse_sektor": "Enerji",
   "kaynak_sembol": "BIST:ARASE",
-  "kayit_sayisi": 1273,
+  "kayit_sayisi": 1275,
   "ilk_tarih": "2021-11-11",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1273,
+    "mevcut_bar_sayisi": 1275,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:01:44+00:00",
     "kaynakta_donen_bar_sayisi": 1221,
@@ -10197,6 +10197,22 @@
       "dusuk": 47.6,
       "kapanis": 48,
       "hacim": 435691
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 48,
+      "yuksek": 48.22,
+      "dusuk": 47,
+      "kapanis": 48.22,
+      "hacim": 391760
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 47.98,
+      "yuksek": 47.98,
+      "dusuk": 47.1,
+      "kapanis": 47.4,
+      "hacim": 30326
     }
   ]
 }

@@ -2,12 +2,12 @@
   "hisse_kodu": "VERUS",
   "hisse_sektor": "Holding",
   "kaynak_sembol": "BIST:VERUS",
-  "kayit_sayisi": 1352,
+  "kayit_sayisi": 1354,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1352,
+    "mevcut_bar_sayisi": 1354,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:23+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10829,6 +10829,22 @@
       "dusuk": 455.25,
       "kapanis": 455.25,
       "hacim": 71803
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 455.5,
+      "yuksek": 469.25,
+      "dusuk": 430,
+      "kapanis": 435,
+      "hacim": 103768
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 478,
+      "yuksek": 478,
+      "dusuk": 435,
+      "kapanis": 460.25,
+      "hacim": 72358
     }
   ]
 }

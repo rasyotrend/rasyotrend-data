@@ -2,12 +2,12 @@
   "hisse_kodu": "ULUUN",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:ULUUN",
-  "kayit_sayisi": 1352,
+  "kayit_sayisi": 1354,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1352,
+    "mevcut_bar_sayisi": 1354,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:14:08+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10829,6 +10829,22 @@
       "dusuk": 5.02,
       "kapanis": 5.11,
       "hacim": 2563674
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 5.11,
+      "yuksek": 5.14,
+      "dusuk": 5.08,
+      "kapanis": 5.12,
+      "hacim": 3112680
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 5.12,
+      "yuksek": 5.12,
+      "dusuk": 5.01,
+      "kapanis": 5.03,
+      "hacim": 202116
     }
   ]
 }

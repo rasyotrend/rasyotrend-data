@@ -2,12 +2,12 @@
   "hisse_kodu": "KATMR",
   "hisse_sektor": "Otomotiv Yan Sanayi",
   "kaynak_sembol": "BIST:KATMR",
-  "kayit_sayisi": 1352,
+  "kayit_sayisi": 1354,
   "ilk_tarih": "2021-07-13",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1352,
+    "mevcut_bar_sayisi": 1354,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:07:58+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10829,6 +10829,22 @@
       "dusuk": 1.11,
       "kapanis": 1.13,
       "hacim": 55507882
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 1.12,
+      "yuksek": 1.14,
+      "dusuk": 1.11,
+      "kapanis": 1.12,
+      "hacim": 66631955
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 1.11,
+      "yuksek": 1.12,
+      "dusuk": 1.1,
+      "kapanis": 1.11,
+      "hacim": 8368925
     }
   ]
 }

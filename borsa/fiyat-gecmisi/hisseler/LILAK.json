@@ -2,12 +2,12 @@
   "hisse_kodu": "LILAK",
   "hisse_sektor": "Kağıt Ürünleri",
   "kaynak_sembol": "BIST:LILAK",
-  "kayit_sayisi": 649,
+  "kayit_sayisi": 651,
   "ilk_tarih": "2024-05-09",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 649,
+    "mevcut_bar_sayisi": 651,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:09:21+00:00",
     "kaynakta_donen_bar_sayisi": 597,
@@ -5205,6 +5205,22 @@
       "dusuk": 17.1,
       "kapanis": 17.45,
       "hacim": 1089470
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 17.48,
+      "yuksek": 17.61,
+      "dusuk": 17.22,
+      "kapanis": 17.3,
+      "hacim": 1065766
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 17.2,
+      "yuksek": 17.7,
+      "dusuk": 17.09,
+      "kapanis": 17.6,
+      "hacim": 363259
     }
   ]
 }

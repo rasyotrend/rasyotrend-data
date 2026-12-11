@@ -2,12 +2,12 @@
   "hisse_kodu": "EKIM",
   "hisse_sektor": "İdari ve Destek Hizmet Faal.",
   "kaynak_sembol": "BIST:EKIM",
-  "kayit_sayisi": 108,
+  "kayit_sayisi": 110,
   "ilk_tarih": "2026-07-09",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 108,
+    "mevcut_bar_sayisi": 110,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T12:57:53+00:00",
     "kaynakta_donen_bar_sayisi": 56,
@@ -877,6 +877,22 @@
       "dusuk": 13.65,
       "kapanis": 13.9,
       "hacim": 2553455
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 13.84,
+      "yuksek": 14.11,
+      "dusuk": 13.69,
+      "kapanis": 13.8,
+      "hacim": 3207475
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 13.73,
+      "yuksek": 13.73,
+      "dusuk": 13.58,
+      "kapanis": 13.6,
+      "hacim": 358673
     }
   ]
 }

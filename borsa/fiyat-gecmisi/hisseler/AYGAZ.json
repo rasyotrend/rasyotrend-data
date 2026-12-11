@@ -2,12 +2,12 @@
   "hisse_kodu": "AYGAZ",
   "hisse_sektor": "Petrol",
   "kaynak_sembol": "BIST:AYGAZ",
-  "kayit_sayisi": 1352,
+  "kayit_sayisi": 1354,
   "ilk_tarih": "2021-07-14",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 1352,
+    "mevcut_bar_sayisi": 1354,
     "durum": "HEDEF_TAMAMLANDI",
     "son_derinlestirme_zamani": "2026-09-25T13:02:17+00:00",
     "kaynakta_donen_bar_sayisi": 1300,
@@ -10829,6 +10829,22 @@
       "dusuk": 231.3,
       "kapanis": 235,
       "hacim": 1266989
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 235,
+      "yuksek": 236,
+      "dusuk": 231.6,
+      "kapanis": 234,
+      "hacim": 777950
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 230.1,
+      "yuksek": 230.6,
+      "dusuk": 226,
+      "kapanis": 226.4,
+      "hacim": 156699
     }
   ]
 }

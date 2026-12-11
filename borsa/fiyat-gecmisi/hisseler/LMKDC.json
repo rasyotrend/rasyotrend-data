@@ -2,12 +2,12 @@
   "hisse_kodu": "LMKDC",
   "hisse_sektor": "Çimento, Beton",
   "kaynak_sembol": "BIST:LMKDC",
-  "kayit_sayisi": 699,
+  "kayit_sayisi": 701,
   "ilk_tarih": "2024-02-22",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 699,
+    "mevcut_bar_sayisi": 701,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:09:25+00:00",
     "kaynakta_donen_bar_sayisi": 647,
@@ -5605,6 +5605,22 @@
       "dusuk": 19.78,
       "kapanis": 20.1,
       "hacim": 1166286
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 20.02,
+      "yuksek": 20.3,
+      "dusuk": 19.86,
+      "kapanis": 19.9,
+      "hacim": 1217907
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 19.91,
+      "yuksek": 19.98,
+      "dusuk": 19.57,
+      "kapanis": 19.69,
+      "hacim": 111064
     }
   ]
 }

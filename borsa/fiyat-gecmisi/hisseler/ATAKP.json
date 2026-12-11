@@ -2,12 +2,12 @@
   "hisse_kodu": "ATAKP",
   "hisse_sektor": "Gıda",
   "kaynak_sembol": "BIST:ATAKP",
-  "kayit_sayisi": 847,
+  "kayit_sayisi": 849,
   "ilk_tarih": "2023-07-27",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 847,
+    "mevcut_bar_sayisi": 849,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:01:53+00:00",
     "kaynakta_donen_bar_sayisi": 795,
@@ -6789,6 +6789,22 @@
       "dusuk": 31.58,
       "kapanis": 33.2,
       "hacim": 421856
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 33.3,
+      "yuksek": 33.5,
+      "dusuk": 32.72,
+      "kapanis": 33,
+      "hacim": 166840
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 32.9,
+      "yuksek": 32.9,
+      "dusuk": 32.4,
+      "kapanis": 32.7,
+      "hacim": 12466
     }
   ]
 }

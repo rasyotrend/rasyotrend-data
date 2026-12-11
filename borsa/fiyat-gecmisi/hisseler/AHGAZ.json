@@ -2,12 +2,12 @@
   "hisse_kodu": "AHGAZ",
   "hisse_sektor": "Gaz Dağıtım ve Taşımacılık",
   "kaynak_sembol": "BIST:AHGAZ",
-  "kayit_sayisi": 991,
+  "kayit_sayisi": 993,
   "ilk_tarih": "2022-12-22",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 991,
+    "mevcut_bar_sayisi": 993,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:01:03+00:00",
     "kaynakta_donen_bar_sayisi": 939,
@@ -7941,6 +7941,22 @@
       "dusuk": 46.5,
       "kapanis": 47.04,
       "hacim": 2075356
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 47.1,
+      "yuksek": 47.8,
+      "dusuk": 47.02,
+      "kapanis": 47.4,
+      "hacim": 2886225
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 47.44,
+      "yuksek": 47.66,
+      "dusuk": 47.24,
+      "kapanis": 47.38,
+      "hacim": 425509
     }
   ]
 }

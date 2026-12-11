@@ -2,12 +2,12 @@
   "hisse_kodu": "BYDNR",
   "hisse_sektor": "Lokanta ve Oteller",
   "kaynak_sembol": "BIST:BYDNR",
-  "kayit_sayisi": 830,
+  "kayit_sayisi": 832,
   "ilk_tarih": "2023-08-21",
-  "son_tarih": "2026-12-09",
+  "son_tarih": "2026-12-11",
   "gecmis_derinlik": {
     "hedef_bar_sayisi": 1300,
-    "mevcut_bar_sayisi": 830,
+    "mevcut_bar_sayisi": 832,
     "durum": "KAYNAKTA_MEVCUT_KADAR",
     "son_derinlestirme_zamani": "2026-09-25T13:03:36+00:00",
     "kaynakta_donen_bar_sayisi": 778,
@@ -6653,6 +6653,22 @@
       "dusuk": 13.16,
       "kapanis": 13.87,
       "hacim": 503395
+    },
+    {
+      "tarih": "2026-12-10",
+      "acilis": 13.52,
+      "yuksek": 13.9,
+      "dusuk": 13.5,
+      "kapanis": 13.59,
+      "hacim": 292961
+    },
+    {
+      "tarih": "2026-12-11",
+      "acilis": 13.59,
+      "yuksek": 13.59,
+      "dusuk": 13.32,
+      "kapanis": 13.41,
+      "hacim": 21212
     }
   ]
 }
